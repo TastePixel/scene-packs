@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>GRIS · TastePixel</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#faf7f1;--ink:#263b42;--dim:#5a696d;--line:#d8dad5;--current:#174f56;--paint:#898b99}
+body{margin:0;color:var(--ink);background:var(--paper);font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans',sans-serif}
+main{height:100vh;height:100dvh;min-height:320px;display:flex;flex-direction:column}
+header,.brand,.tools,.row,.controls,.scene{display:flex;align-items:center;gap:12px}
+header,.row{justify-content:space-between;padding:9px clamp(15px,2vw,38px)}
+header{border-bottom:1px solid var(--line)}
+.brand svg{height:33px;width:33px;color:#bf4856}
+.brand b{font:normal 23px Georgia,serif;letter-spacing:.21em}
+.brand span{border-left:1px solid var(--line);padding-left:17px;font-size:12px;letter-spacing:.045em}
+.brand span,.scene small,#size,nav small,#chapter{color:var(--dim)}
+button,select,a{font:inherit;color:inherit;background:none;text-decoration:none;border:0;cursor:pointer}
+button,a,select{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:9px 12px;font-weight:500;border-radius:8px;white-space:nowrap;min-height:40px}
+button:hover,a:hover,select:hover{background:#263c420d}
+button:focus-visible,a:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid #c14651;outline-offset:-2px}
+button,select,#edit{transition:background-color .15s}
+#edit{border:1px solid #bfcac7}
+select{font-size:13px;max-width:134px}
+svg{display:block;width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+section{position:relative;flex:1;min-height:0;background:#101c26;display:flex;align-items:center;justify-content:center}
+canvas{width:100%;height:100%;display:block;object-fit:contain;cursor:pointer}
+canvas:fullscreen{background:#0d1822}
+[hidden]{display:none!important}
+#failure{max-width:28em;color:#fff;text-align:center;padding:16px;font-size:17px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+.scene{gap:14px}
+#title{font-size:clamp(14px,1.35vw,18px);font-weight:580;text-wrap:balance}
+#title::before{content:'';display:inline-block;width:11px;height:11px;margin:0 10px 2px 0;background:var(--paint);border-radius:50% 40% 55% 45%}
+#position,#size,nav small{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12px;letter-spacing:.045em}
+.controls,.tools{gap:5px}
+.tools{justify-self:end}
+#size{margin-right:15px}
+#play{background:var(--current);color:white;border-radius:30px;min-width:119px}
+#play:hover{background:#256971}
+#play svg{width:17px;height:17px;fill:currentColor;stroke:none}
+nav{display:flex;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#bfcac7 transparent;border-top:1px solid var(--line);gap:5px;padding:5px 1.2vw 7px}
+nav a{font-size:13px;gap:10px;flex:none;position:relative}
+nav a[aria-current=true]{background:#e0ebe7;color:#113c40;font-weight:650}
+nav a[aria-current=true] small{color:#3d6163}
+#chapter{display:none}
+@media(max-width:900px){#size{display:none}.row{grid-template-columns:minmax(0,1fr) auto auto}.scene{gap:8px}}
+@media(max-width:730px) and (orientation:portrait){
+ main{height:auto;min-height:100dvh}
+ header{padding:7px 11px;gap:4px}
+ .brand{gap:6px}.brand b{font-size:19px}.brand svg{width:24px}.brand span{display:none}
+ #language{max-width:105px}
+ header a,select{padding:7px;font-size:12px}
+ section{flex:none;aspect-ratio:var(--ratio,16/9)}
+ .row{padding:10px 15px 4px;grid-template-columns:1fr auto;gap:8px}
+ .scene{grid-column:1/-1;justify-content:space-between;flex-direction:row-reverse}
+ #title{font-size:17px}
+ .controls,.tools{gap:1px}
+ button{min-height:44px}
+ #play{min-width:96px;padding:8px 10px}
+ #chapter{display:block;font-size:14px;line-height:1.65;margin:0;padding:4px 18px 16px}
+ nav{display:grid;grid-template-columns:1fr;padding:8px 12px;gap:0}
+ nav a{min-height:49px;justify-content:flex-start;white-space:normal;font-size:14px;gap:14px;border-bottom:1px solid var(--line);border-radius:0}
+ nav a[aria-current=true]{border-color:transparent;border-radius:8px}
+ nav a::after{content:'';width:9px;height:9px;margin-left:auto;background:var(--pigment);border-radius:50%;flex-shrink:0}
+}
+@media(max-height:500px) and (orientation:landscape){
+ main{min-height:220px}
+ header,.row{padding:2px 12px}
+ #size,.brand span,nav,#position{display:none}
+ .row{gap:4px}
+ #title{font-size:12px}
+ button,select,#edit{padding:5px 8px;min-height:34px;font-size:12px}
+ #play{min-width:92px}
+}
+@media(max-width:370px){#edit svg{display:none}.tools button{padding:8px}.controls button{padding-inline:7px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="brand">
+ <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" stroke-width=".9"/><path d="M18 1L30 23L6 23ZM18 16V35" stroke-width="1"/><path d="M6 23L18 16L30 23Z" fill="currentColor"/><circle cx="18" cy="12" r="1" fill="currentColor"/></svg>
+ <b>GRIS</b><span>TastePixel &nbsp; / &nbsp; © Nomada Studio</span>
+ </div>
+ <div class="tools">
+ <select id="language" aria-label="Language">
+  <option value="zh" lang="zh">简体中文</option><option value="en" lang="en">English</option>
+  <option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option>
+  <option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option>
+  <option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option>
+ </select>
+ <a id="edit" href="gris-motion.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21l1-6L17 2l5 5L9 20zM14 5l5 5M4 15l5 5"/></svg><span>Edit scene</span></a>
+ </div>
+</header>
+<section>
+ <canvas tabindex="0" role="button" aria-label="Pause"></canvas>
+ <p role="alert" id="failure" hidden></p>
+</section>
+<footer>
+ <div class="row">
+  <div class="scene" aria-live="polite"><small id="position"></small><strong id="title"></strong></div>
+  <div class="controls">
+   <button id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+   <button id="play"><svg viewBox="0 0 20 20" aria-hidden="true"><path/></svg><span></span></button>
+   <button id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+  </div>
+  <div class="tools">
+   <span id="size"></span>
+   <button id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.4 10a9 9 0 1 1 .3 5"/></svg></button>
+   <button id="expand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg></button>
+  </div>
+ </div>
+ <p id="chapter"></p>
+ <nav></nav>
+</footer>
+</main>
+<script src="TastePixelScenes.js"></script>
+<script>
+'use strict'
+const dictionary={
+ zh:['语言','编辑此幕','上一幕','下一幕','播放','暂停','回到首帧','全屏','场景目录','空格暂停或播放，左右键切换场景','无法载入场景。请确认 PLAY.html 与 TastePixelScenes.js 在同一文件夹。'],
+ en:['Language','Edit scene','Previous scene','Next scene','Play','Pause','First frame','Full screen','Scenes','Space to play or pause, arrow keys to change scenes','Could not load the scene. Keep PLAY.html and TastePixelScenes.js in the same folder.'],
+ ja:['言語','編集する','前の場面','次の場面','再生','一時停止','最初のコマ','全画面','場面一覧','スペースで再生と停止、左右キーで場面を切り替え','場面を読み込めません。PLAY.html と TastePixelScenes.js を同じフォルダーに置いてください。'],
+ ko:['언어','장면 편집','이전 장면','다음 장면','재생','일시 정지','첫 프레임','전체 화면','장면 목록','스페이스바로 재생 또는 일시 정지, 화살표로 장면 전환','장면을 열 수 없습니다. PLAY.html과 TastePixelScenes.js를 같은 폴더에 두세요.'],
+ fr:['Langue','Modifier','Scène précédente','Scène suivante','Lecture','Pause','Première image','Plein écran','Scènes','Espace pour lire ou suspendre, flèches pour changer de scène','Scène indisponible. Placez PLAY.html et TastePixelScenes.js dans le même dossier.'],
+ de:['Sprache','Bearbeiten','Vorige Szene','Nächste Szene','Abspielen','Pause','Erstes Bild','Vollbild','Szenen','Leertaste für Wiedergabe oder Pause, Pfeiltasten für Szenenwechsel','Szene nicht geladen. Lege PLAY.html und TastePixelScenes.js in denselben Ordner.'],
+ es:['Idioma','Editar escena','Escena anterior','Escena siguiente','Reproducir','Pausa','Primer fotograma','Pantalla completa','Escenas','Espacio para reproducir o pausar, flechas para cambiar de escena','No se pudo cargar la escena. Guarda PLAY.html y TastePixelScenes.js en la misma carpeta.'],
+ pt:['Idioma','Editar cena','Cena anterior','Próxima cena','Reproduzir','Pausa','Primeiro quadro','Tela cheia','Cenas','Espaço para reproduzir ou pausar e setas para trocar de cena','Não foi possível carregar a cena. Mantenha PLAY.html e TastePixelScenes.js na mesma pasta.']
+}
+const scenes={"zh":[["碎裂的巨手","盯住靠近人物的一道裂缝。把迈步切换为站立，看看双腿停下后，裙摆还能透露出多少风向。"],["水中阶梯","水面几乎贴着格里斯的肩。暂停时沿白线向右看，对比水波起伏和三角海草的摆动。"],["深海潜游","找出中央倒三角形的身影。把下潜切换为翻转潜游，观察尖角与身旁的两点白光怎样一起转向。"],["云中高塔","放大塔尖下方的长拱门，用门框量一量起跳的高度。远景里的角色很小，裙摆的轮廓格外重要。"],["灯顶驻足","把灯的上边缘当作地面，先看脚尖，再看发梢。背景里成群的孢子各有自己的节奏。"],["红日与斜塔","沿着斜坡找到塔边的人影。对照明亮的窗洞，观察深色裙摆展开时，轮廓会不会和岩石连在一起。"],["风中高台","旗子上沿固定在横梁上，两个尖角却在摆动。对比旗角与裙角，看看哪一处更早改变方向。"],["墨影追逐","先跟住鸟眼，再用前方的石柱作参照。切换疾飞和俯冲，鸟喙的轨迹比飘散的尾迹更容易看清。"],["林间小伙伴","看方块顶边与花茎相接的位置。小步走时身体轻轻颠动，蹦跳时花枝会随着身体一起抬高。"],["藤蔓与双手","暂停在跳跃最高点，先看脚下的石掌，再找左侧浮起的碎块。石掌的位置固定，碎块会自行旋转。"],["红鸟与花园","对比鸣叫和展尾。看鸟冠和尾羽各自转过多大角度，再试着找出白色眼睛眨动的那一帧。"],["蓝色掌心","沿着巨像的侧脸找到垂下的发卷。它轻摆的速度很慢，适合和掌心上方短促的跳跃对照。"],["水下光树","先看树右边的方形树冠。把它暂时隐藏，看看枝条在哪儿分叉，再恢复树冠观察亮度的变化。"],["幽蓝萤叶","选右侧最长的叶片，比较轻摇和迎流舒展。叶柄的位置几乎不变，叶尖划出的弧线却不同。"],["洞窟方灯","先看中央大灯，再看右侧小灯。两盏灯有不同的明灭周期，试着暂停在一亮一暗的瞬间。"],["红沙孤树","用垂直的树干作参照。放大树脚下的人影，看裙摆的弧线如何衬出山坡的斜度。"],["行走的红岩","选一条腿，比较迈步与屈伸。以地平线为准，观察落脚处的水平位移和弧线的弯曲程度。"]],"en":[["The Shattered Hand","Pick a crack in the finger nearest Gris and follow her stride against it. Switch to the standing pose and watch how the hem still gives away the direction of the wind."],["Submerged Steps","Look where the surface meets Gris’s shoulder. Follow the ripples to the right and compare their rhythm to the swaying triangular kelp."],["Into the Deep","Find the dark triangle in the center. Switch from a dive to a roll and watch the point turn with the two flecks of light beside it."],["Tower in the Clouds","Zoom in on the narrow doorway near the top. Use the sides of the arch to gauge the height of a jump and watch the silhouette of the skirt change."],["Atop the Lantern","Follow the feet along the top of the lantern, then look at the ends of the hair. Each cluster of spores drifts at a different pace."],["Red Sun and Leaning Tower","Find the tiny figure at the foot of the tower. Watch how the hem stands out against the pale sky and blends into the rocks as it drops."],["Platforms in the Wind","The banner hangs from a fixed beam. Compare the two points of fabric with the hem of the skirt to see which changes direction first."],["The Ink Chase","Keep your eyes on the bird’s beak as it passes a column. Compare a swoop with level flight, then look back at the trails of ink."],["Forest Friend","Watch where the stem meets the top of the cube. The body barely bobs with each short step, but a hop lifts the whole flower into the air."],["Vines and Hands","Pause at the top of the jump. Use the palm as a fixed reference to track the rotating chips of stone on the left."],["The Red Bird’s Garden","Compare the call with the tail display. Notice which motion moves the crest more, then try to catch the white eye blinking."],["The Blue Palm","Follow the lock of hair hanging beside the cheek. Its slow swing gives you a way to time the short jump over the palm."],["The Luminous Tree","Hide the square canopy on the right to trace where the branches split. Bring it back and watch how the brightness changes over the same lines."],["Glowing Blue Leaves","Compare the gentle sway with the unfurling motion of the long leaf on the right. Follow the arc of the tip while the base stays in place."],["Cave Lanterns","Compare the central light with the one on the right. Their pulses differ in length. Try to pause when one is bright and the other is dim."],["Lone Tree in Red Sand","Use the upright trunk as a guide. Zoom in on the figure at its foot and compare the curved edge of the dress with the slope of the dune."],["The Walking Stone","Follow one leg through a step and a bend. Use the horizon to judge how far the tip travels and how sharply the leg curves."]],"ja":[["砕けた大きな手","グリスのすぐそばにある石の指のひびを目印に、足の運びを追ってみましょう。立ち姿に切り替えると、裾のなびきだけでも風向きが分かります。"],["水中の階段","グリスの肩に触れそうな水面の線を右へたどります。波の上下と、三角の海藻が左右に揺れるリズムを比べてみてください。"],["深海へ","中央に浮かぶ黒い逆三角形を探します。潜る動きから回転潜水に切り替えて、三角の先と二つの白い光がどう回るかを見てみましょう。"],["雲の中の塔","塔の上の細い入り口を拡大します。両側の柱を目印にすると、グリスが跳ぶ高さやスカートの輪郭の変化を追いやすくなります。"],["灯りの上で","灯りの上辺に接する足先から髪の先へと目を移してみましょう。岩の上を漂う胞子も、集まりごとに異なる速さで揺れています。"],["赤い太陽と斜塔","塔のふもとに小さな人影を探します。空を背にしたときと岩に重なったときで、裾の形がどう見えるかを比べてください。"],["風の中の足場","旗の上端は横木に留まっています。旗の先とグリスの裾に注目して、どちらが先に向きを変えるか確かめてみましょう。"],["墨の影の追跡","石柱を目印にくちばしの軌道を追います。高速飛行と急降下を見比べてから、後ろにたなびく墨の筋にも注目してください。"],["森の友だち","花の茎が頭に接しているところを見てみましょう。小刻みに歩くときはわずかに上下し、跳ねると花ごと高く持ち上がります。"],["蔓と両手","ジャンプの頂点で一時停止します。下の手のひらを目印にして、左側の石のかけらが少しずつ回転する様子を追ってください。"],["赤い鳥の庭","鳴く動きと尾を広げる動きで、冠羽の傾きを比べます。白い目が閉じる一瞬も探してみましょう。"],["青い手のひら","巨像の頬に沿って垂れた巻き毛を見てください。ゆっくりした揺れと、手のひらの上での短いジャンプを比べられます。"],["水中の光る木","右側の樹冠を隠し、枝がどこで分かれるかをたどります。再び表示すると、同じ枝の上で明るさが変わるのが分かります。"],["青く光る葉","右側の長い葉を選び、そよぐ動きと流れに広がる動きを見比べましょう。根元はほぼ同じ位置にあり、葉先が描く弧が変わります。"],["洞窟の灯り","中央と右側の灯りでは、明滅の周期が違います。一方が明るく、もう一方が暗くなる瞬間で止めてみましょう。"],["赤い砂の一本木","まっすぐな幹を目印に、根元の人影を拡大します。裾の丸みと、そのすぐ下にある砂丘の傾きを見比べてください。"],["歩く赤い岩","一本の脚を選んで歩く動きと曲げ伸ばしを比べます。地平線に沿って脚の先が移動する距離と、脚のしなり方を追ってみてください。"]],"ko":[["부서진 거대한 손","손가락에 난 금을 기준으로 옷자락을 따라가 보세요. 한 프레임씩 넘기면 옷이 등 뒤로 가장 멀리 펼쳐지는 순간을 찾을 수 있습니다."],["물속 계단","머리 옆으로 지나가는 물결과 가장 높은 계단의 높이를 비교해 보세요. 수면을 가로지르는 선을 숨기면 다리의 움직임이 더 잘 보입니다."],["심해 잠수","물고기 한 마리를 골라 헤엄치다가 몸을 옆으로 돌리도록 바꿔 보세요. 꼬리지느러미의 폭이 가장 좁아지는 순간을 찾아보세요."],["구름 속 탑","둥근 창 아래 좁은 입구에 서 있는 그리스를 찾아보세요. 화면을 확대하면 아치의 수직선 앞에서 치맛자락이 흔들리는 모습이 보입니다."],["등불 위에서","발밑의 노란 선을 기준으로 삼아 보세요. 그리스의 동작을 느리게 재생하면 발이 제자리에 머무는 동안 옷자락이 얼마나 기우는지 알 수 있습니다."],["붉은 해와 기울어진 탑","탑을 잠시 숨기고 언덕의 윤곽을 따라가 보세요. 다시 탑을 표시한 뒤 창이 기운 방향과 언덕의 기울기를 비교해 보세요."],["바람 속 발판","두 갈래로 갈라진 깃발 끝을 보세요. 깃발만 느리게 움직이도록 하면 둥근 빛이 밝아졌다가 어두워지는 주기와 비교할 수 있습니다."],["먹빛 그림자의 추격","빠르게 날다가 아래로 내리꽂는 동작으로 바꿔 보세요. 부리가 기둥 가까이 왔을 때 하얀 눈의 높이가 어떻게 달라지는지 확인하세요."],["숲속 친구","친구가 폴짝 뛰는 순간을 멈춰 보세요. 두 레이어의 동작을 연동하면 가장 높이 올라갔을 때도 꽃줄기가 머리에 붙어 있습니다."],["덩굴과 두 손","아래쪽 손 옆의 돌조각을 하나씩 숨겨 보세요. 검지와 발끝 사이로 드러나는 배경의 폭을 보면 그리스가 뛰어오른 높이를 가늠할 수 있습니다."],["붉은 새의 정원","새가 우는 자세와 꼬리를 펼치는 자세를 번갈아 보세요. 소리 없이도 부리 근처와 깃털 끝의 윤곽이 달라지는 모습을 볼 수 있습니다."],["푸른 손바닥","손목 근처에 늘어진 머리카락을 골라 흔들리는 폭을 줄여 보세요. 머리카락 끝과 팔 사이에 얼마나 공간이 남는지 살펴보세요."],["물속 빛의 나무","밝은 사각형 두 개를 지켜보세요. 한쪽의 시작 시점을 조절해서 하나가 밝아질 때 다른 하나는 어두워지게 해 보세요."],["푸르게 빛나는 잎","늘어진 덩굴 하나를 선택하세요. 덩굴이 흔들릴 때 맨 아래 잎과 천장에 붙은 줄기 중 어느 쪽이 더 크게 움직이는지 살펴보세요."],["동굴 등불","헤엄치기에서 아래로 잠수하는 동작으로 바꿔 보세요. 등불의 윗변을 기준으로 몸이 기울고 다리가 돌아가는 과정을 따라가 보세요."],["붉은 모래 위의 나무","나무 밑동 옆의 작은 인물을 찾아보세요. 그리스를 숨겼다가 다시 표시하면 나뭇가지가 얼마나 높은 곳까지 뻗어 있는지 짐작할 수 있습니다."],["걸어가는 붉은 바위","다리 하나를 골라 걷는 동작과 제자리에서 굽혔다 펴는 동작을 비교하세요. 다리 끝이 다시 지면에 닿는 순간을 찾아보세요."]],"fr":[["La main brisée","Prenez la fissure du grand doigt comme repère. Avancez image par image et suivez le bord du manteau qui s’écarte du dos à chaque foulée."],["Les marches immergées","Comparez la hauteur de la vague à celle de la tête. Masquez le filet clair qui traverse le bassin pour mieux distinguer le mouvement des jambes."],["Plongée en eaux profondes","Choisissez un seul poisson et passez de la nage au virage. Examinez la largeur de sa queue au moment où il présente son flanc."],["La tour dans les nuages","Cherchez Gris dans l’ouverture sous le disque. Agrandissez la vue pour observer son vêtement contre le bord vertical de l’arcade."],["Sur la lanterne","Observez les pieds au-dessus du trait jaune. Réduisez la vitesse du personnage pour voir le bas de sa robe s’incliner tandis que ses pieds restent à la même hauteur."],["Soleil rouge et tour penchée","Dans l’éditeur, masquez la tour et regardez où se termine la pente. Rétablissez-la pour retrouver l’angle entre les fenêtres et le sol."],["Plateformes au vent","Suivez les deux pointes de la bannière. Ralentissez le tissu sans toucher à la lumière ronde pour dissocier les deux rythmes."],["La poursuite d’encre","Passez du vol rapide au piqué. Faites une pause quand le bec longe une colonne et comparez sa hauteur à celle de l’œil blanc."],["L’ami de la forêt","Sur le cube, passez des petits pas au bond. Activez la liaison avec la fleur et vérifiez que le pied de sa tige reste posé sur la tête."],["Lianes et mains","Masquez les éclats un à un. Le vide entre les doigts permet alors de mieux suivre la pointe du pied pendant le saut."],["Le jardin de l’oiseau rouge","Alternez entre le cri et le déploiement de la queue. Repérez les changements de silhouette autour de l’œil et des plumes dans ces deux animations muettes."],["La paume bleue","Suivez la mèche qui descend près du poignet. Diminuez son amplitude et mesurez visuellement la distance qui la sépare du bras."],["L’arbre lumineux","Comparez la lumière des deux couronnes. Décalez le début de l’une des pistes pour qu’un carré s’illumine pendant que l’autre s’assombrit."],["Feuilles bleues lumineuses","Sélectionnez une liane verticale. Comparez la position de la dernière feuille à celle du point d’attache quand la tige s’incline."],["Les lanternes de la grotte","Passez de la nage au plongeon. Le bord supérieur de la lanterne sert de ligne de référence pour suivre la rotation du corps."],["L’arbre solitaire des sables rouges","Repérez la petite silhouette au pied de l’arbre. Masquez le personnage puis remettez-le en place pour apprécier l’échelle des branches."],["Le rocher qui marche","Sélectionnez une patte et comparez la marche à la flexion sur place. Regardez le moment où son extrémité touche la ligne du sol."]],"de":[["Die zerbrochene Hand","Beobachte den Saum des Kleides vor der hellen Bruchkante. Schalte Bild für Bild weiter, bis der Stoff am weitesten hinter Gris ausschwingt."],["Versunkene Stufen","Vergleiche die Wellenhöhe neben dem Kopf mit dem Rand der obersten Stufe. Blende die Wasserlinie aus, um zu sehen, wie sich die Beine im Wasser bewegen."],["In der Tiefe","Wähle einen Fisch und wechsle vom Schwimmen zur Drehung. Achte darauf, wann die Schwanzflosse am schmalsten erscheint."],["Turm in den Wolken","Suche Gris in der schmalen Öffnung unter dem runden Fenster. Vergrößere die Ansicht und verfolge den Rocksaum vor der senkrechten Kante."],["Auf der Laterne","Nutze die helle Oberkante als Bezugslinie für die Füße. Lass den Wind langsamer am Kleid ziehen und beobachte, welche Teile der Figur sich kaum bewegen."],["Rote Sonne und schiefer Turm","Blende den Turm kurz aus und folge dem Hang bis zum Bildrand. Vergleiche nach dem Einblenden die Neigung der Fenster mit dem Gefälle."],["Plattformen im Wind","Folge den beiden Spitzen der Fahne. Verringere das Tempo des Stoffes und vergleiche die Bewegung mit dem Pulsieren des kleinen Lichtrings."],["Der Tintenschatten","Wechsle vom schnellen Flug zum Sturzflug. Sieh auf die Höhe des hellen Auges, wenn sich die Schnabelspitze dem nächsten Pfeiler nähert."],["Waldgefährte","Lass den Würfel hüpfen. Prüfe an der höchsten Stelle, ob der Stiel noch auf der Oberkante sitzt, wenn du die Bewegung beider Ebenen koppelst."],["Ranken und Hände","Blende die Splitter neben der unteren Hand einzeln aus. So wird der Abstand zwischen den Füßen und der oberen Kante des Zeigefingers leichter sichtbar."],["Der Garten des roten Vogels","Vergleiche die Pose beim Rufen mit dem Auffächern des Schwanzes. Achte darauf, wie sich die Silhouette am Schnabel und am Ende der Federn verändert."],["Die blaue Handfläche","Wähle die lose Haarsträhne am Handgelenk und verringere ihre Auslenkung. Wie nah kommt die Spitze dabei noch an den Unterarm?"],["Der Lichtbaum","Beobachte die beiden hellen Quadrate. Versetze die Phase einer Krone, bis ihr Licht heller wird, während das andere verblasst."],["Leuchtende blaue Blätter","Wähle eine der hängenden Ranken. Achte beim Schwingen auf den Unterschied zwischen der Bewegung des untersten Blatts und der des Ansatzes."],["Höhlenlaternen","Wechsle vom Schwimmen zum Abtauchen. Vergleiche die Körperachse mit der Oberkante der Laterne und verfolge die Drehung der Beine."],["Einsamer Baum im roten Sand","Suche die Gestalt direkt am Stamm. Blende sie aus und wieder ein, um die Höhe des Baums im Verhältnis zu Gris einzuschätzen."],["Der wandernde Fels","Wähle ein Bein und vergleiche den Schritt mit der Beugung auf der Stelle. Achte darauf, wann die Spitze wieder den Boden berührt."]],"es":[["La mano rota","Usa una grieta vertical como referencia para seguir los pasos de Gris. Cuando se detiene, ¿hacia qué lado se dobla el vestido?"],["Escalones sumergidos","Sigue la superficie del agua hasta la silueta de Gris. Compara el vaivén de las algas del lado derecho con el ritmo de las ondas."],["En las profundidades","Busca el triángulo oscuro del centro. Al cambiar de inmersión a giro, sigue el vértice inferior y los dos puntos de luz que lo acompañan."],["La torre entre nubes","Amplía la abertura más alta bajo el óculo. Prueba el salto de la pequeña figura y mide la distancia que recorre dentro del arco."],["Sobre el farol","Mira dónde se apoyan los pies sobre el borde del farol. Observa cuánto se mueve el pelo mientras las esporas brillan en la ladera."],["Sol rojo y torre inclinada","Sigue la diagonal que forman la falda y el terreno. Al cambiar de postura, comprueba si aún se distingue a Gris contra el cielo."],["Plataformas al viento","Busca la bandera bajo la pasarela y alterna entre Ondear y Ráfaga. Compara cuánto se alejan las dos puntas del mástil."],["La sombra de tinta","Sigue el ojo blanco del pájaro cuando cruza la columna. Detén la animación y oculta las columnas para ver las formas huecas en la estela."],["Un amigo del bosque","Compara la altura de los pasos del cubo con la de sus brincos. Fíjate en la unión entre el tallo de la flor y el borde del cubo."],["Enredaderas y manos","Fíjate en el hueco bajo los pies de Gris. Oculta las esquirlas más cercanas si quieres seguir la silueta de la palma durante el salto."],["El jardín del pájaro rojo","Alterna entre Cantar y Desplegar la cola. Mira cómo se inclina la cresta y detén el movimiento cuando el pájaro cierre el ojo."],["La palma azul","Sigue el mechón que cae junto a la mejilla de la estatua. Compáralo con el movimiento más breve de Gris sobre la mano."],["El árbol de luz","Oculta la copa de la derecha para seguir la bifurcación de las ramas. Vuelve a mostrarla y observa cómo se ilumina el contorno."],["Hojas azules luminosas","Compara el balanceo y la apertura de la hoja larga de la derecha. Sigue la punta y comprueba cuánto se desplaza la base."],["Faroles de la cueva","Mira a la vez el farol del centro y el de la derecha. Intenta pausar cuando uno se atenúe y el otro alcance su máximo brillo."],["Árbol solitario en la arena roja","Amplía la figura al pie del árbol. Usa la vertical del tronco para distinguir la inclinación del cuerpo y el vuelo de la falda."],["La roca andante","Sigue una de las patas y cambia del paso a la flexión. Compara la altura del extremo con la línea del horizonte."]],"pt":[["A mão partida","Escolha uma rachadura no dedo mais próximo para acompanhar a passada de Gris. Mude para a pose em pé e repare na direção do vento pela barra do vestido."],["Degraus submersos","Observe o ponto em que a superfície encontra o corpo de Gris. Siga uma onda até as algas triangulares à direita e compare o ritmo dos dois movimentos."],["Nas profundezas","Localize o triângulo no centro. Passe do mergulho ao giro e acompanhe a ponta do triângulo e os dois pontinhos de luz."],["Torre nas nuvens","Aproxime a imagem da abertura logo abaixo da janela redonda. Use a altura do arco como referência para comparar as poses de Gris durante o salto."],["Sobre a lanterna","Confira onde os pés tocam a borda iluminada. Observe as pontas do cabelo e os pontos de luz espalhados pela encosta à esquerda."],["Sol vermelho e torre inclinada","Acompanhe o trecho em que a saia quase se confunde com a encosta. Em qual pose a silhueta de Gris se destaca melhor contra o sol?"],["Plataformas ao vento","Encontre a bandeira de duas pontas sob a passarela. Compare Tremular com Rajada e veja até onde chegam as pontas do tecido."],["A perseguição de tinta","Siga o olho branco do pássaro entre as colunas. Pause e oculte as colunas para ver os espaços vazios no rastro de tinta."],["Amigo da floresta","Compare os passos curtos do cubo com os saltos. Acompanhe o ponto em que o caule toca o topo da cabeça na subida e na descida."],["Trepadeiras e mãos","Observe a distância dos pés até a palma. Oculte as lascas de pedra próximas aos dedos para enxergar melhor o contorno da mão."],["Jardim do pássaro vermelho","Alterne entre Cantar e Abrir a cauda. Observe em qual movimento a crista se inclina mais e tente pausar na hora em que o pássaro pisca."],["A palma azul","Acompanhe a curva da mecha que cai junto ao rosto. Compare o balanço do cabelo de pedra com o salto curto de Gris sobre a mão."],["A árvore de luz","Oculte a copa da direita para ver onde os galhos se dividem. Ao exibir a copa novamente, observe a luz sobre os mesmos traços."],["Folhas azuis luminosas","Compare o balanço suave da folha comprida à direita com a abertura na corrente. Percorra o arco da ponta e confira se a base sai do lugar."],["Lanternas da caverna","Acompanhe a lanterna central e a da direita ao mesmo tempo. Tente pausar quando uma estiver brilhante e a outra quase apagada."],["Árvore solitária na areia vermelha","Aproxime a imagem de Gris junto à árvore. Use a linha vertical do tronco para observar como o vestido se abre sobre a areia."],["A rocha que anda","Escolha uma perna e alterne entre a passada e a flexão. Compare a altura da ponta com a linha do horizonte a cada quadro."]]}
+const $=id=>document.getElementById(id)
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),nav=document.querySelector('nav')
+const library=globalThis.TastePixelScenes
+const keys=library?.keys||[],format=n=>String(n).padStart(2,'0')
+const palette=['#889294','#0e86a4','#0471c2','#ca637a','#768444','#9d2b3c','#dc5f55','#591937','#b4486a','#66a393','#c03b34','#599cc7','#1975a1','#245f83','#53699e','#df4052','#9b203b']
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+const languageKey='tastepixel-editor-language'
+function initialLanguage(){
+  let saved
+  try{saved=localStorage.getItem(languageKey)}catch{}
+  for(const code of [new URLSearchParams(location.search).get('lang'),saved,...(navigator.languages||[]),navigator.language]){
+    const base=code?.toLowerCase().split(/[-_]/)[0]
+    if(Object.hasOwn(dictionary,base))return base
+  }
+  return 'en'
+}
+let lang=initialLanguage(),film,index=-1,running=!reduced.matches,elapsed=0,previous=0,request=0
+const links=keys.map((key,i)=>{
+  const a=document.createElement('a')
+  a.href='#'+key
+  a.style.setProperty('--pigment',palette[i])
+  a.append(document.createElement('small'),document.createElement('span'))
+  a.firstChild.textContent=format(i+1)
+  a.onclick=()=>window.scrollTo(0,0)
+  nav.append(a)
+  return a
+})
+function updatePlay(){
+  const action=dictionary[lang][running?5:4]
+  $('play').lastElementChild.textContent=action
+  $('play').querySelector('path').setAttribute('d',running?'M4 3h4v14H4ZM12 3h4v14h-4Z':'M5 2L18 10L5 18Z')
+  canvas.setAttribute('aria-label',scenes[lang][index][0]+' · '+action)
+}
+function localize(){
+  const t=dictionary[lang]
+  document.documentElement.lang=lang
+  $('language').value=lang
+  $('edit').lastElementChild.textContent=t[1]
+  const labels={language:0,prev:2,next:3,reset:6,expand:7}
+  for(const [id,i] of Object.entries(labels)){
+    $(id).title=t[i]
+    $(id).setAttribute('aria-label',t[i])
+  }
+  $('failure').hidden=!!film
+  canvas.hidden=document.querySelector('footer').hidden=$('edit').hidden=!film
+  if(!film){
+    $('failure').textContent=t[10]
+    return
+  }
+  canvas.title=t[9]
+  nav.setAttribute('aria-label',t[8])
+  links.forEach((a,i)=>{
+    a.lastChild.textContent=scenes[lang][i][0]
+    a.setAttribute('aria-current',String(i===index))
+  })
+  const current=links[index]
+  if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft=current.offsetLeft-(nav.clientWidth-current.offsetWidth)/2
+  const [title,hint]=scenes[lang][index]
+  document.title=(lang==='zh'?'格里斯':'GRIS')+' · '+title+' | TastePixel'
+  $('title').textContent=title
+  $('chapter').textContent=hint
+  $('edit').href='gris-motion.html?lang='+lang+'#'+film.key
+  updatePlay()
+}
+function frame(now){
+  elapsed+=Math.max(0,Math.min(140,now-previous))
+  previous=now
+  film.draw(ctx,elapsed)
+  request=requestAnimationFrame(frame)
+}
+function schedule(){
+  cancelAnimationFrame(request)
+  previous=performance.now()
+  if(running&&film&&!document.hidden)request=requestAnimationFrame(frame)
+  if(film)updatePlay()
+}
+function openScene(){
+  const next=Math.max(0,keys.indexOf(location.hash.slice(1)))
+  if(index===next)return
+  cancelAnimationFrame(request)
+  index=next
+  film=null
+  try{
+    if(library)film=library.create(keys[index])
+    if(film){
+      elapsed=0
+      canvas.width=film.width
+      canvas.height=film.height
+      document.documentElement.style.setProperty('--ratio',film.width+'/'+film.height)
+      document.documentElement.style.setProperty('--paint',palette[index])
+      $('position').textContent=format(index+1)+' / '+keys.length
+      $('size').textContent=film.width+' × '+film.height
+      film.draw(ctx,0)
+    }
+  }catch(error){console.error(error);film=null}
+  localize()
+  schedule()
+}
+function change(delta){
+  if(film)location.hash=keys[(index+delta+keys.length)%keys.length]
+}
+$('language').onchange=()=>{
+  lang=$('language').value
+  try{localStorage.setItem(languageKey,lang)}catch{}
+  localize()
+}
+$('prev').onclick=()=>change(-1)
+$('next').onclick=()=>change(1)
+$('play').onclick=canvas.onclick=()=>{running=!running;schedule()}
+$('reset').onclick=()=>{running=false;elapsed=0;film.draw(ctx,0);schedule()}
+$('expand').hidden=!document.fullscreenEnabled
+$('expand').onclick=async()=>{
+  try{await canvas.requestFullscreen()}catch{$('expand').hidden=true}
+}
+document.onkeydown=e=>{
+  if(!film||e.target.tagName==='SELECT'||e.altKey||e.ctrlKey||e.metaKey)return
+  if(e.code==='ArrowLeft'||e.code==='ArrowRight'){
+    e.preventDefault()
+    if(!e.repeat)change(e.code==='ArrowRight'?1:-1)
+  }
+  if((e.code==='Space'&&!e.target.closest('button,a'))||(e.code==='Enter'&&e.target===canvas)){
+    e.preventDefault()
+    if(!e.repeat)canvas.click()
+  }
+}
+addEventListener('hashchange',openScene)
+document.addEventListener('visibilitychange',schedule)
+reduced.addEventListener('change',()=>{running=!reduced.matches;schedule()})
+openScene()
+</script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+{
+  "game": "pentiment",
+  "version": "2.0.0",
+  "source": "https://store.steampowered.com/app/1205520/Pentiment/",
+  "selected": [
+    {
+      "id": "ship",
+      "name": "红帆船上的弄臣",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_4a2a8108297df2f4a291d21dcb9e9e37cc401bd6.jpg?t=1759874806",
+      "file": "reference/01-ship.jpg",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 2010313,
+      "sha256": "d639d4f46fe8ca98f0945cf9e8910eca37bb846b8b39e88a3bb7f4071c7f72db"
+    },
+    {
+      "id": "manuscript",
+      "name": "蓝金手抄本",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_7cc180047897c1529c0e50a5ab3364d111fd4d07.jpg?t=1759874806",
+      "file": "reference/02-manuscript.jpg",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 2113947,
+      "sha256": "fe8614fd548844f40f952282670efc5ca7e6dbde8e6a81f6c7c55144b7612dbc"
+    },
+    {
+      "id": "dog",
+      "name": "村口与小狗握手",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_a40cdf831fecf580d3bbaf874b8706376411f759.jpg?t=1759874806",
+      "file": "reference/03-dog.jpg",
+      "width": 7680,
+      "height": 4320,
+      "bytes": 3974643,
+      "sha256": "3bec4cca3df8855823e58895b034475a771995af0e754ef54fd6338feadc077b"
+    },
+    {
+      "id": "scriptorium",
+      "name": "烛光抄写室",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_70d470504c13cc3e7d12171b7218c940d2b18418.jpg?t=1759874806",
+      "file": "reference/04-scriptorium.jpg",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 1493392,
+      "sha256": "8f3c4ac0255d8b26c7816d40aca2eb293eec85d5ac2ccb242d62e9764af04cc6"
+    },
+    {
+      "id": "workshop",
+      "name": "纺线妇人群像",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_8c76f962adb8901d873e48660bf3147656c1d1b4.jpg?t=1759874806",
+      "file": "reference/05-workshop.jpg",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 2101710,
+      "sha256": "1afd1166f0b8a454027398b682fd356710aabde8c53df6dfc92263c3fa90ade8"
+    },
+    {
+      "id": "glossary",
+      "name": "彩绘图鉴",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_43572e235e0b64651a7f7bd7f55efd2931181732.jpg?t=1759874806",
+      "file": "reference/09-glossary.jpg",
+      "width": 7680,
+      "height": 4320,
+      "bytes": 4606089,
+      "sha256": "dae840cd1ff449c657766d91789f64fda1bfc072bd48c5a652579ca92c8a02a4"
+    }
+  ]
+}

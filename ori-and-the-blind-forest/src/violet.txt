@@ -1,0 +1,46 @@
+荆刺孢子|Spiked spore|棘の胞子|가시 포자|Spore épineuse|Stachelspore|Espora espinosa|Esporo espinhoso
+舒展尖刺|Extend spines|棘を伸ばす|가시 뻗기|Déployer les épines|Stacheln ausfahren|Extender espinas|Estender espinhos
+原地滚动|Roll in place|その場で転がる|제자리 구르기|Rouler sur place|Auf der Stelle rollen|Rodar sin avanzar|Rolar no lugar
+蛛网|Spiderweb|クモの巣|거미줄|Toile d’araignée|Spinnennetz|Telaraña|Teia de aranha
+棘藤|Bramble|茨の蔓|가시덩굴|Ronce|Dornenranke|Zarza|Cipó espinhoso
+悬叶|Trailing leaves|垂れ葉|늘어진 잎|Feuilles pendantes|Hängende Blätter|Hojas colgantes|Folhas pendentes
+藤叶摇曳|Swaying leaves|蔓の葉の揺れ|덩굴잎 흔들림|Feuillage bercé|Blätterschwanken|Vaivén de las hojas|Balanço das folhas
+洞穴菇|Cave mushroom|洞窟のキノコ|동굴 버섯|Champignon des grottes|Höhlenpilz|Seta de cueva|Cogumelo de caverna
+菌盖轻摆|Nodding cap|傘の揺れ|갓 흔들림|Chapeau oscillant|Wippender Pilzhut|Balanceo del sombrero|Balanço do chapéu
+荧光孢尘|Glowing spores|光る胞子|형광 포자|Spores lumineuses|Leuchtsporen|Esporas luminosas|Esporos luminosos
+向上飘散|Drift upward|上に漂う|위로 흩날리기|Dérive vers le haut|Aufwärts treiben|Flotar hacia arriba|Flutuar para cima
+蓝雾深渊|Blue mist abyss|青霧の深淵|푸른 안개 심연|Gouffre brumeux|Blauer Nebelabgrund|Abismo de niebla azul|Abismo de névoa azul
+枯枝剪影|Bare branches|枯れ枝の影|마른 가지 그림자|Silhouette des branches|Kahle Zweige|Ramas desnudas|Galhos secos
+雾中石群|Rocks in the mist|霧の岩群|안갯속 바위|Rochers dans la brume|Felsen im Nebel|Rocas en la niebla|Pedras na névoa
+岩顶垂根|Hanging roots|天井の根|천장 뿌리|Racines suspendues|Hängende Wurzeln|Raíces colgantes|Raízes suspensas
+蛛巢岩拱|Webbed arch|クモの岩アーチ|거미굴 아치|Arche aux toiles|Spinnenbogen|Arco de telarañas|Arco de teias
+菌菇岩柱|Mushroom pillar|キノコの岩柱|버섯 돌기둥|Pilier aux champignons|Pilzfelsen|Pilar de setas|Pilar de cogumelos
+岩谷底床|Ravine floor|峡谷の底|협곡 바닥|Fond du ravin|Schluchtgrund|Fondo del barranco|Fundo da ravina
+深坑天光|Light from above|穴の天光|구덩이의 햇살|Lumière du puits|Schachtlicht|Luz del pozo|Luz do poço
+坠落光迹|Falling light trail|落下の光跡|낙하 빛줄기|Traînée de chute|Fallende Lichtspur|Estela de caída|Rastro de queda
+蓝光流动|Streaming blue light|青光の流れ|푸른빛 흐름|Flux de lumière bleue|Blauer Lichtstrom|Flujo de luz azul|Fluxo de luz azul
+左侧棘岩|Left thorn cliff|左の茨の崖|왼쪽 가시 절벽|Falaise épineuse gauche|Linke Dornenklippe|Risco espinoso izquierdo|Penhasco espinhoso esquerdo
+右侧棘岩|Right thorn cliff|右の茨の崖|오른쪽 가시 절벽|Falaise épineuse droite|Rechte Dornenklippe|Risco espinoso derecho|Penhasco espinhoso direito
+崖边白苔|Pale cliff moss|崖の白苔|절벽의 흰 이끼|Mousse pâle de falaise|Helles Klippenmoos|Musgo claro del risco|Musgo claro do penhasco
+赤色棘核|Scarlet thorn core|紅い茨の核|붉은 가시핵|Cœur de ronce écarlate|Roter Dornenkern|Núcleo de espinas rojas|Núcleo de espinhos vermelhos
+刺尖反光|Spine glints|棘先の反射|가시 끝 반사광|Reflets sur les épines|Glanz der Dornen|Reflejos de espinas|Reflexos nos espinhos
+暖光明灭|Warm flicker|暖光の明滅|따뜻한 빛 깜빡임|Scintillement chaud|Warmes Flackern|Destello cálido|Cintilação quente
+横斜蛛丝|Crossed silk|交差する糸|교차한 거미실|Fils croisés|Gekreuzte Fäden|Hilos cruzados|Fios cruzados
+青雾峡谷|Teal mist gorge|青緑の峡谷|청록빛 협곡|Gorge turquoise|Türkise Schlucht|Garganta turquesa|Garganta turquesa
+远处的岩层|Distant strata|遠方の岩層|먼 암석층|Strates lointaines|Ferne Gesteinsschichten|Estratos lejanos|Camadas rochosas distantes
+左侧悬岩|Left overhang|左の張り出し岩|왼쪽 돌출 바위|Surplomb gauche|Linker Überhang|Saliente izquierdo|Saliência esquerda
+洞顶玄岩|Basalt ceiling|玄武岩の天井|현무암 천장|Plafond basaltique|Basaltdecke|Techo de basalto|Teto de basalto
+斜绷蛛丝|Taut silk|張りつめた糸|팽팽한 거미실|Fil tendu|Gespannter Faden|Hilo tenso|Fio esticado
+白苔巨石|Moss-covered boulder|白苔の巨石|흰 이끼 바위|Rocher moussu|Moosfels|Peñasco con musgo|Rochedo com musgo
+绒苔|Velvet moss|綿苔|보송이끼|Mousse veloutée|Samtmoos|Musgo aterciopelado|Musgo aveludado
+荆谷底床|Thorn valley floor|茨の谷底|가시 골짜기 바닥|Fond de la vallée épineuse|Dornentalboden|Fondo del valle espinoso|Fundo do vale espinhoso
+下撑木桩|Support post|支柱|지지 기둥|Poteau de soutien|Stützpfosten|Poste de apoyo|Pilar de apoio
+倾斜断木|Sloping plank|傾いた板|기울어진 판자|Planche inclinée|Schräges Brett|Tablón inclinado|Prancha inclinada
+右侧页岩|Right shale|右の頁岩|오른쪽 셰일|Schiste à droite|Rechter Schiefer|Lutita derecha|Folhelho à direita
+斜木桩|Angled post|斜めの杭|기울어진 말뚝|Pieu oblique|Schräger Pfahl|Poste inclinado|Estaca inclinada
+前景长丝|Foreground silk|手前の長糸|앞쪽 긴 거미실|Fil du premier plan|Vorderer Spinnfaden|Hilo en primer plano|Fio em primeiro plano
+萤芽|Glow bud|光の芽|빛 새싹|Bourgeon lumineux|Leuchtknospe|Brote luminoso|Broto luminoso
+萤光摇曳|Wavering glow|揺らめく光|일렁이는 빛|Lueur vacillante|Flackerndes Licht|Brillo oscilante|Brilho oscilante
+紫光花苞|Violet bud|紫光の蕾|보랏빛 봉오리|Bouton violet|Violette Knospe|Capullo violeta|Botão violeta
+花瓣展开|Unfurl petals|花びらを広げる|꽃잎 펼치기|Déployer les pétales|Blütenblätter öffnen|Abrir pétalos|Abrir pétalas
+花苞呼吸|Bud pulse|蕾の呼吸|꽃봉오리 맥동|Pulsation du bouton|Pulsierende Knospe|Pulso del capullo|Pulsação do botão

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>哈迪斯 · 场景放映 | TastePixel</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--line:#263041;--muted:#a3b3ca;--ice:#c7dfff}
+body{margin:0;background:#090d15;color:#eef3ff;font:14px/1.45 system-ui,-apple-system,'PingFang SC',sans-serif}
+main{display:flex;flex-direction:column;height:100svh;min-height:300px}
+header,footer,nav,aside,.brand{display:flex;align-items:center;gap:10px}
+header,footer{justify-content:space-between;padding:12px 2.2vw}
+header{border-bottom:1px solid var(--line)}
+b{font-size:19px;letter-spacing:-.04em}
+i{color:#8fb7ff;font-style:normal}
+span{color:var(--muted)}
+#title{border-left:1px solid #414a5c;margin-left:7px;padding-left:18px}
+a,button{background:none;color:var(--ice);font:inherit;border:0;text-decoration:none;cursor:pointer;border-radius:7px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:6px;padding:8px 12px;min-height:38px}
+a:hover,button:hover{background:#222f42;color:white}
+#play{background:var(--ice);color:#0d1c34;font-weight:600}
+#play:hover{background:#edf5ff}
+section{flex:1;min-height:0;background:black;display:flex;align-items:center;justify-content:center}
+canvas{display:block;object-fit:contain;width:100%;height:100%;cursor:pointer}
+canvas:focus-visible{outline:2px solid var(--ice);outline-offset:-2px}
+footer{border-top:1px solid var(--line)}
+nav{gap:4px;flex-wrap:wrap;justify-content:center}
+nav a{color:#a6b6ce}
+nav a[aria-current=true]{background:#263751;color:white}
+nav small{opacity:.6;font-variant-numeric:tabular-nums}
+#position{min-width:54px;font-variant-numeric:tabular-nums}
+svg{width:18px;height:18px}
+#chapter,nav em{display:none}
+#hud[aria-pressed=true]{box-shadow:inset 0 0 0 1px #4e6080}
+[hidden]{display:none!important}
+@media(max-width:960px){nav small,#position{display:none}footer{justify-content:center;gap:4px}nav a{padding-inline:8px}}
+@media(max-width:745px){header,footer{padding:6px 10px}header .brand span,#title{display:none}footer{flex-direction:column;gap:6px}nav{width:100%}nav a{font-size:13px;flex:1;padding:5px 7px;min-height:36px}#play,#expand,#reset{min-height:44px}aside{gap:6px}b{font-size:17px}header a{padding:6px}}
+@media(max-width:490px){nav a{flex-basis:30%}#title{display:inline;font-size:12px;margin-left:0;padding-left:9px}}
+@media(max-height:500px) and (orientation:landscape){header,#reset,nav small,#position{display:none}footer{padding:3px 6px;flex-direction:row}nav a{font-size:12px;padding:3px}#play,#expand{min-height:36px}}
+@media(max-width:745px) and (orientation:portrait){
+  main{height:auto;min-height:100svh;justify-content:flex-start}
+  section{flex:none;aspect-ratio:16/9}
+  footer{padding:8px 16px 18px;align-items:stretch}
+  aside{order:-2;justify-content:center}
+  #chapter{display:block;order:-1;margin:7px 0 14px;color:var(--muted);font-size:13px;line-height:1.65}
+  #chapter b{color:white;display:block;font-size:19px;margin-bottom:3px}
+  nav{display:grid;grid-template-columns:1fr;gap:0}
+  nav a{display:flex;justify-content:flex-start;gap:14px;min-height:51px;padding:8px 12px;border-top:1px solid var(--line);border-radius:0;font-size:14px}
+  nav small,nav em{display:block;font:inherit;color:var(--muted)}
+  nav em{font-size:12px;margin-left:auto}
+  nav a[aria-current=true]{border-radius:8px;border-color:transparent}
+  #title{display:none}
+}
+@media(min-width:746px),(orientation:landscape){
+  nav{flex:1;min-width:0;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:thin;scrollbar-color:#445370 transparent;scroll-padding-inline:16px}
+  nav a{flex:none}
+  #chapter{display:none}
+  section{width:100%}
+  nav a{min-height:36px}
+}
+@media(max-width:745px) and (orientation:portrait){nav a{flex-basis:auto}nav a small{flex:none}}
+</style>
+<main>
+<header>
+ <div class="brand"><b>Taste<i>Pixel</i></b><span> / Hades</span><strong id="title"></strong></div>
+ <a id="edit" href="hades-motion.html">编辑此场景 ↗</a>
+</header>
+<section><canvas tabindex="0" role="button" aria-label="切换播放" title="空格暂停，左右键切换场景"></canvas></section>
+<footer>
+ <span id="position"></span>
+ <nav aria-label="切换场景"></nav>
+ <div id="chapter" aria-live="polite"></div>
+ <aside>
+  <button id="reset" title="回到首帧" aria-label="回到首帧"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9a8.5 8.5 0 1 1 0 7 M4 3v6h6"/></svg></button>
+  <button id="play"></button>
+  <button id="hud" aria-pressed="true" title="切换战斗状态栏、祝福与生命值">界面</button>
+  <button id="expand" aria-label="全屏" title="全屏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+ </aside>
+</footer>
+</main>
+<script src="TastePixelScenes.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id), cv=document.querySelector('canvas')
+const ctx=cv.getContext('2d'),{keys,names,create}=TastePixelScenes
+const two=n=>String(n).padStart(2,'0')
+const hints=[
+  ['白弧与剑锋','观察扎格列欧斯手里的剑和身前的弧光。在编辑器里切换突刺，比较剑尖与光迹的方向。'],
+  ['冥犬的耳朵','视线移向画面上方。冥犬吐舌喘气时下颌开合，警戒时头部与双耳的角度一起改变。'],
+  ['爆燃与余烬','比较火团向外膨胀与暗色浓烟的节奏。隐藏火团，单看飞溅的火星。'],
+  ['箭离弦的瞬间','沿着绿线从弓臂看向牛头人。留意受击处的火光和向上飘起的数字。'],
+  ['持杯石像','在拱桥旁找到托着杯子的石像。举杯与倾杯时，手腕和杯口朝向不同。'],
+  ['指尖上的猫头鹰','观察雅典娜指尖的猫头鹰。歪头时冠羽随头倾斜，眨眼时眼睑盖住瞳孔。']
+]
+const tabs=keys.map((k,i)=>{
+  const a=document.createElement('a')
+  a.href='#'+k
+  a.innerHTML='<small>'+two(i+1)+'</small>'+names[k]+'<em>'+hints[i][0]+'</em>'
+  document.querySelector('nav').append(a)
+  return a
+})
+let film, elapsed=0, previous=0,raf=0,withHud=true
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+let running=!reduced.matches
+function tick(now){
+  if(now-previous>=32){
+    if(previous)elapsed+=Math.min(160,now-previous)
+    previous=now
+    film.draw(ctx,elapsed)
+  }
+  raf=requestAnimationFrame(tick)
+}
+function update(){
+  cancelAnimationFrame(raf);previous=0
+  if(running&&!document.hidden)raf=requestAnimationFrame(tick)
+  $('play').textContent=running?'Ⅱ　暂停':'▶　播放'
+  cv.setAttribute('aria-label',names[film.key]+(running?'，点击暂停':'，点击播放'))
+}
+function openScene(){
+  const [id,obj,clip]=location.hash.slice(1).split('/')
+  const key=keys.includes(id)?id:keys[0]
+  film=create(key)
+  const t=film.ids.get(obj)
+  if(t&&Object.hasOwn(t.names,clip)){t.cfg.active=clip;film.sync(t,clip)}
+  cv.width=film.width;cv.height=film.height
+  $('edit').href='hades-motion.html#'+key
+  $('title').textContent=names[key]
+  $('chapter').innerHTML='<b>'+two(keys.indexOf(key)+1)+'　'+names[key]+'</b>'+hints[keys.indexOf(key)][1]
+  $('position').textContent=two(keys.indexOf(key)+1)+' / '+two(keys.length)
+  tabs.forEach((a,i)=>a.setAttribute('aria-current',String(key===keys[i])))
+  document.title=names[key]+' · 哈迪斯 | TastePixel'
+  const nav=document.querySelector('nav'),chosen=tabs[keys.indexOf(key)]
+  if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft+=chosen.getBoundingClientRect().left-nav.getBoundingClientRect().left-(nav.clientWidth-chosen.clientWidth)/2
+  if(matchMedia('(max-width:745px) and (orientation:portrait)').matches)window.scrollTo(0,0)
+  $('hud').hidden=!film.ids.has('hud-life')
+  elapsed=0;drawHud();update()
+}
+function drawHud(){
+  for(const t of film.layers)if(t.id.startsWith('hud-'))t.cfg.visible=withHud
+  $('hud').setAttribute('aria-pressed',String(withHud))
+  film.draw(ctx,elapsed)
+}
+$('hud').onclick=()=>{withHud=!withHud;drawHud()}
+$('play').onclick=cv.onclick=()=>{running=!running;update()}
+$('reset').onclick=()=>{running=false;elapsed=0;film.draw(ctx,0);update()}
+$('expand').hidden=!document.fullscreenEnabled
+$('expand').onclick=async()=>{try{await cv.requestFullscreen()}catch{$('expand').hidden=true}}
+document.onkeydown=e=>{
+  if(e.code==='Space'||(e.code==='Enter'&&e.target===cv)){
+    e.preventDefault();if(!e.repeat)cv.click()
+  }else if(['ArrowLeft','ArrowRight'].includes(e.code)){
+    e.preventDefault()
+    location.hash=keys[(keys.indexOf(film.key)+keys.length+(e.code==='ArrowRight'?1:-1))%keys.length]
+  }
+}
+addEventListener('hashchange',openScene)
+document.addEventListener('visibilitychange',update)
+reduced.addEventListener('change',()=>{running=!reduced.matches;update()})
+openScene()
+</script>
+</html>

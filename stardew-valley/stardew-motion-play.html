@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>六个场景 · TastePixel</title>
+<style>
+  *{box-sizing:border-box}
+  body{background:#13221e;margin:0;color:white;font:14px system-ui,"PingFang SC",sans-serif}
+  main{height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  canvas{width:100%;height:auto;max-height:calc(100svh - 56px);image-rendering:pixelated;object-fit:contain;cursor:pointer;min-height:0}
+  nav{min-height:56px;display:flex;align-items:center;gap:8px;justify-content:center;width:100%}
+  a,button{font:inherit;color:#d7eade;border:0;background:none;text-decoration:none;border-radius:6px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+  button{margin-left:6px;background:#25433b}
+  a:hover,button:hover{background:#345e51}
+  a[aria-current=true]{background:#e7f7df;color:#154139;font-weight:650}
+  @media(max-width:720px){nav{gap:2px}a,button{padding:8px 6px;font-size:12px}button{margin-left:0}}
+</style>
+<main>
+  <canvas id="stage" role="button" tabindex="0" title="点击播放或暂停"></canvas>
+  <nav aria-label="场景切换"><button id="switch"></button></nav>
+</main>
+<script src="./TastePixelScenes.js"></script>
+<script>
+  const canvas=document.getElementById('stage')
+  const pen=canvas.getContext('2d')
+  const btn=document.getElementById('switch')
+  const {keys,names,create}=TastePixelScenes
+  const tabs=keys.map((key,index)=>{
+    const a=document.createElement('a')
+    a.textContent=['河岸','大厅','秋收','农场','雷雨','小镇'][index]
+    a.href='#'+key;a.title=names[key]
+    btn.before(a)
+    return a
+  })
+  let film,elapsed=0,last=0,run=!matchMedia('(prefers-reduced-motion: reduce)').matches
+  function show(){
+    const [id,object,clip]=location.hash.slice(1).split('/')
+    const key=keys.includes(id)?id:keys[0]
+    film=create(key)
+    const t=film.ids.get(object)
+    if(t&&Object.hasOwn(t.names,clip)){
+      const group=['angler','rod','line','lure','froth']
+      const linked=key==='river'&&group.includes(object)?group:[object]
+      for(const target of linked){
+        const selected=film.ids.get(target)
+        selected.cfg.active=clip;selected.cfg.phase=0
+      }
+    }
+    canvas.width=film.width;canvas.height=film.height
+    canvas.setAttribute('aria-label',names[key]+'，点击暂停或播放')
+    document.title=names[key]+' · TastePixel'
+    tabs.forEach((a,i)=>a.setAttribute('aria-current',keys[i]===key))
+    last=elapsed=0
+    film.draw(pen,0)
+  }
+  function tick(now){
+    if(run&&now-last>=32){
+      if(last)elapsed+=Math.min(now-last,150)
+      last=now
+      film.draw(pen,elapsed)
+    }
+    requestAnimationFrame(tick)
+  }
+  function label(){btn.textContent=run?'暂停':'播放'}
+  function toggle(){run=!run;last=0;label()}
+  canvas.onclick=btn.onclick=toggle
+  document.onkeydown=e=>{
+    if(e.code==='Space'||e.code==='Enter'&&e.target===canvas){
+      e.preventDefault()
+      if(!e.repeat)toggle()
+    }
+    if(e.code==='ArrowRight'||e.code==='ArrowLeft'){
+      const i=keys.indexOf(film.key)
+      location.hash=keys[(i+keys.length+(e.code==='ArrowRight'?1:-1))%keys.length]
+    }
+  }
+  addEventListener('hashchange',show)
+  label();show();requestAnimationFrame(tick)
+</script>
+</html>

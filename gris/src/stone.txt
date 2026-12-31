@@ -1,0 +1,47 @@
+云天|Clouded sky|雲空|구름 낀 하늘|Ciel nuageux|Wolkenhimmel|Cielo nublado|Céu nublado
+三角风铃|Triangular chime|三角の風鈴|삼각 풍경|Carillon triangulaire|Dreieckiges Windspiel|Campana triangular|Sino triangular
+东侧瓦砾|Eastern rubble|東の瓦礫|동쪽 잔해|Décombres à l’est|Östliche Trümmer|Escombros del este|Escombros a leste
+伸出的手|Outstretched hand|差し伸べた手|내민 손|Main tendue|Ausgestreckte Hand|Mano extendida|Mão estendida
+倒塌的石柱|Fallen column|倒れた石柱|쓰러진 돌기둥|Colonne renversée|Gestürzte Säule|Columna caída|Coluna caída
+倒悬的墨迹|Suspended ink|垂れた墨|매달린 먹물|Encre en suspens|Hängende Tinte|Tinta suspendida|Tinta suspensa
+前景碎石|Foreground stones|手前の小石|앞쪽 돌조각|Pierres au premier plan|Steine im Vordergrund|Piedras en primer plano|Pedras em primeiro plano
+半埋拱门|Buried arch|埋もれたアーチ|파묻힌 아치|Arche enfouie|Verschütteter Bogen|Arco enterrado|Arco soterrado
+卷曲的石发|Stone curls|石の巻き髪|돌로 된 곱슬머리|Boucles de pierre|Steinerne Locken|Rizos de piedra|Cachos de pedra
+叶枝|Leafy branch|葉の茂る枝|잎 달린 가지|Rameau feuillu|Blattzweig|Rama frondosa|Ramo com folhas
+圆叶灌木|Round-leaved shrub|丸葉の低木|둥근잎 관목|Buisson à feuilles rondes|Rundblättriger Strauch|Arbusto de hoja redonda|Arbusto de folhas redondas
+垂落发缕|Loose locks|垂れた髪|늘어진 머리카락|Mèches libres|Lose Strähnen|Mechones sueltos|Mechas soltas
+头顶细塔|Crown spires|頭上の尖塔|머리 위 첨탑|Flèches sur le front|Turmspitzen am Kopf|Agujas sobre la frente|Torres sobre a testa
+头顶花朵|Crowning bloom|頭の上の花|머리 위의 꽃|Fleur sur la tête|Blüte auf dem Kopf|Flor en la cabeza|Flor na cabeça
+小步走|Short steps|小刻みに歩く|종종걸음|Petits pas|Kleine Schritte|Pasos cortos|Passos curtos
+弯曲的红树|Curved red tree|曲がった赤い木|굽은 붉은 나무|Arbre rouge courbé|Gebogener roter Baum|Árbol rojo curvo|Árvore vermelha curva
+掌心阴影|Palm shadow|手のひらの影|손바닥 그림자|Ombre de la paume|Schatten der Handfläche|Sombra de la palma|Sombra da palma
+断指|Broken finger|折れた指|부러진 손가락|Doigt brisé|Gebrochener Finger|Dedo roto|Dedo partido
+断腕|Broken wrist|砕けた手首|부러진 손목|Poignet brisé|Gebrochenes Handgelenk|Muñeca rota|Pulso partido
+断裂的长阶|Broken staircase|崩れた階段|부서진 계단|Escalier brisé|Zerbrochene Treppe|Escalera rota|Escada partida
+方块伙伴|Cube companion|四角い仲間|네모난 친구|Compagnon cubique|Würfelfreund|Amigo cúbico|Amigo cúbico
+方芽树|Square-bud tree|四角いつぼみの木|네모난 새싹 나무|Arbre à bourgeons carrés|Baum mit eckigen Knospen|Árbol de brotes cuadrados|Árvore de brotos quadrados
+明灭|Twinkle|明滅|반짝임|Scintillement|Funkeln|Centelleo|Cintilação
+星尘|Stardust|星屑|별가루|Poussière d’étoiles|Sternenstaub|Polvo de estrellas|Poeira estelar
+暗红树皮|Crimson bark|深紅の樹皮|진홍색 나무껍질|Écorce cramoisie|Karminrote Rinde|Corteza carmesí|Casca carmesim
+浮旋|Drifting spin|浮遊回転|떠서 돌기|Rotation en apesanteur|Schwebende Drehung|Giro flotante|Giro suspenso
+灰色山脊|Grey ridge|灰色の尾根|회색 능선|Crête grise|Grauer Bergrücken|Cresta gris|Crista cinzenta
+玫红树干|Rose trunk|薔薇色の幹|장밋빛 나무줄기|Tronc rose|Rosafarbener Stamm|Tronco rosado|Tronco rosado
+白色沙地|White sand|白い砂地|하얀 모래|Sable blanc|Weißer Sand|Arena blanca|Areia branca
+石屑|Stone chip|石片|돌조각|Éclat de pierre|Steinsplitter|Esquirla de piedra|Lasca de pedra
+石拱柱|Arch pillar|アーチの柱|아치 기둥|Pilier de l’arche|Bogenpfeiler|Pilar del arco|Pilar do arco
+石指环|Stone ring|石の指輪|돌반지|Bague en pierre|Steinring|Anillo de piedra|Anel de pedra
+石掌|Stone palm|石の手のひら|돌 손바닥|Paume de pierre|Steinerne Handfläche|Palma de piedra|Palma de pedra
+石掌食指|Stone index finger|石の人差し指|돌 검지|Index de pierre|Steinerner Zeigefinger|Índice de piedra|Indicador de pedra
+石雕侧脸|Statue in profile|石像の横顔|석상의 옆얼굴|Profil de la statue|Profil der Statue|Perfil de la estatua|Perfil da estátua
+石雕手臂|Statue’s arm|石像の腕|석상의 팔|Bras de la statue|Arm der Statue|Brazo de la estatua|Braço da estátua
+石雕肩背|Statue’s shoulder|石像の肩|석상의 어깨|Épaule de la statue|Schulter der Statue|Hombro de la estatua|Ombro da estátua
+粗藤|Thick vine|太いつる|굵은 덩굴|Liane épaisse|Dicke Ranke|Enredadera gruesa|Cipó grosso
+花苞|Flower buds|つぼみ|꽃봉오리|Boutons de fleurs|Blütenknospen|Capullos|Botões de flor
+苔屑|Moss fleck|苔の欠片|이끼 조각|Brin de mousse|Moosstück|Mota de musgo|Pedaço de musgo
+西侧瓦砾|Western rubble|西の瓦礫|서쪽 잔해|Décombres à l’ouest|Westliche Trümmer|Escombros del oeste|Escombros a oeste
+赭色斜坡|Ochre slope|黄土色の坂|황토색 비탈|Pente ocre|Ockerfarbener Hang|Ladera ocre|Encosta ocre
+蹦跳|Hop|跳ねる|폴짝 뛰기|Bond|Hüpfen|Brinco|Salto
+轻摆|Gentle swing|軽い揺れ|살랑임|Balancement léger|Sanftes Pendeln|Balanceo suave|Balanço suave
+迎风摇曳|Sway in the wind|風になびく|바람에 흔들림|Ondulation au vent|Im Wind wiegen|Vaivén al viento|Balanço ao vento
+远坡|Distant slope|遠くの斜面|먼 비탈|Pente lointaine|Ferner Hang|Colina lejana|Encosta distante
+远处瓦砾|Distant rubble|遠くの瓦礫|먼 잔해|Décombres au loin|Ferne Trümmer|Escombros lejanos|Escombros distantes

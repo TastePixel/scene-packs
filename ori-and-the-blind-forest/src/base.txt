@@ -1,0 +1,22 @@
+瀑布与碧潭|Waterfall pool|滝と碧い池|폭포와 푸른 연못|Bassin de la cascade|Wasserfall am See|Poza de la cascada|Lago da cachoeira
+垂藤交锋|Vine crossing|垂れ藤の攻防|덩굴 사이의 대치|Duel entre les lianes|Duell im Lianenhain|Duelo entre lianas|Duelo entre cipós
+金色洞池|Golden grotto|黄金の洞窟池|황금 동굴 연못|Grotte dorée|Goldene Grotte|Gruta dorada|Gruta dourada
+荆棘深坑|Thorn pit|いばらの深穴|가시 구덩이|Gouffre épineux|Dornenschlucht|Foso de espinas|Fosso de espinhos
+白苔斜桥|White moss bridge|白苔の斜橋|흰 이끼 다리|Pont de mousse blanche|Weiße Moosbrücke|Puente de musgo blanco|Ponte de musgo branco
+荆棘窄道|Thorn ledge|いばらの細道|가시 오솔길|Sentier épineux|Dornenpfad|Paso de espinas|Trilha de espinhos
+远景|Background|遠景|원경|Arrière-plan|Hintergrund|Fondo|Fundo
+静止|Still|静止|정지|Immobile|Stillstand|Inmóvil|Imóvel
+植被|Foliage|植生|식물|Végétation|Pflanzen|Vegetación|Vegetação
+光影|Lighting|光と影|빛과 그림자|Éclairage|Beleuchtung|Iluminación|Iluminação
+水流|Water|水流|물결|Eau|Wasser|Agua|Água
+地形|Terrain|地形|지형|Terrain|Gelände|Terreno|Terreno
+特效|Effects|エフェクト|효과|Effets|Effekte|Efectos|Efeitos
+道具|Props|小道具|소품|Accessoires|Requisiten|Objetos|Objetos
+角色|Characters|キャラクター|캐릭터|Personnages|Figuren|Personajes|Personagens
+生物|Creatures|生き物|생물|Créatures|Kreaturen|Criaturas|Criaturas
+奥日|Ori|オリ|오리|Ori|Ori|Ori|Ori
+赛安|Sein|セイン|세인|Sein|Sein|Sein|Sein
+驻足呼吸|Idle breathing|立ち止まって呼吸|서서 숨쉬기|Respiration au repos|Ruhiges Atmen|Respirar en reposo|Respirar em repouso
+腾空下落|Fall through the air|空中で落下|공중 낙하|Chute en plein vol|Freier Fall|Caída en el aire|Queda no ar
+轻跑|Light run|軽く走る|가볍게 달리기|Course légère|Leichter Lauf|Trote suave|Corrida leve
+起跳落地|Jump and land|跳躍と着地|점프와 착지|Saut et réception|Sprung und Landung|Salto y aterrizaje|Salto e pouso

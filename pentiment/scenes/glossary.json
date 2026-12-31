@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "name": "彩绘词条",
+  "size": [1920,1080],
+  "style": {"paper":0.53},
+  "objects": [
+    {"id":"book","type":"lectern","x":0,"y":0},
+    {"id":"text","type":"glossScript","x":0,"y":0},
+    {"id":"vines","type":"vines","x":0,"y":0},
+    {"id":"interior","type":"chapel","x":351,"y":179},
+    {"id":"blessing","type":"blessing","x":696,"y":257},
+    {"id":"cross","type":"glossButton","x":1828,"y":73,"seed":1},
+    {"id":"eye","type":"glossButton","x":1828,"y":956},
+    {"id":"candle0","type":"votive","x":538,"y":437,"scale":0.88,"offset":0},
+    {"id":"candle1","type":"votive","x":553,"y":446,"scale":0.97,"offset":0.72},
+    {"id":"candle2","type":"votive","x":578,"y":401,"scale":1.35,"offset":1.44},
+    {"id":"candle3","type":"votive","x":1224,"y":260,"scale":0.88,"offset":2.16},
+    {"id":"candle4","type":"votive","x":1181,"y":417,"scale":1.14,"offset":2.88},
+    {"id":"candle5","type":"votive","x":1219,"y":414,"scale":1.37,"offset":3.5999999999999996},
+    {"id":"candle6","type":"votive","x":1197,"y":419,"scale":0.93,"offset":4.32},
+    {"id":"candle7","type":"votive","x":1062,"y":502,"scale":1.17,"offset":5.04},
+    {"id":"artist","type":"pilgrim","x":950,"y":368,"seed":1},
+    {"id":"gertrude","type":"pilgrim","x":807,"y":412,"seed":2},
+    {"id":"abbess","type":"pilgrim","x":1119,"y":337,"seed":3},
+    {"id":"point","type":"manicule","x":836,"y":301},
+    {"id":"cat","type":"marginalCat","x":1432,"y":272,"scale":1.05},
+    {"id":"falcon","type":"gryllus","x":1445,"y":514,"scale":1.05},
+    {"id":"frog","type":"toad","x":1414,"y":746},
+    {"id":"hound","type":"whiteHound","x":537,"y":775}
+  ]
+}

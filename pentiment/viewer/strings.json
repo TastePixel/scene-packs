@@ -1,0 +1,10 @@
+{
+"zh":["暂停","播放","全景","近看","省电","标准","高清","画布","局部缓存及纸纹","每帧重绘","像素内存估算","场景","上一幕","下一幕","画质","动作编辑器","场景搭建"],
+"en":["Pause","Play","Wide","Detail","Eco","Standard","HD","Canvas","Patches & grain","Redrawn","Pixel storage","Scene","Previous","Next","Quality","Motion editor","Scene builder"],
+"fr":["Pause","Lecture","Ensemble","Détail","Éco","Normal","HD","Toile","Cache et grain","Zone redessinée","Mémoire des pixels","Scène","Précédente","Suivante","Qualité","Éditeur","Composition"],
+"de":["Pause","Start","Gesamt","Detail","Sparsam","Standard","HD","Leinwand","Puffer und Körnung","Neu gezeichnet","Pixelspeicher","Szene","Zurück","Weiter","Qualität","Animationseditor","Szene gestalten"],
+"es":["Pausa","Reproducir","General","Detalle","Eco","Normal","HD","Lienzo","Caché y grano","Área redibujada","Memoria de píxeles","Escena","Anterior","Siguiente","Calidad","Editor","Composición"],
+"pt":["Pausar","Reproduzir","Geral","Detalhe","Eco","Normal","HD","Tela","Cache e grão","Área redesenhada","Memória de pixels","Cena","Anterior","Próxima","Qualidade","Editor","Composição"],
+"ja":["一時停止","再生","全景","拡大","省電力","標準","高精細","画面","キャッシュと紙目","再描画率","画素の推定容量","場面","前へ","次へ","画質","動作編集","シーン構成"],
+"ko":["일시 정지","재생","전체","확대","절전","표준","고화질","캔버스","캐시와 질감","다시 그린 면적","픽셀 메모리","장면","이전","다음","화질","동작 편집","장면 구성"]
+}

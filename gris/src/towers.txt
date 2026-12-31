@@ -1,0 +1,51 @@
+下层拱廊|Lower arcade|下階の回廊|아래 아케이드|Arcade inférieure|Unterer Bogengang|Galería inferior|Galeria inferior
+云霞|Rose clouds|茜雲|장밋빛 구름|Nuages rosés|Abendwolken|Nubes rosadas|Nuvens rosadas
+光晕呼吸|Pulsing glow|光の脈動|빛의 맥동|Halo pulsé|Pulsieren|Halo pulsante|Halo pulsante
+光环|Halo|光の輪|빛의 고리|Halo|Lichtring|Halo|Halo
+升降|Rise and fall|上下動|오르내리기|Monter et descendre|Auf und ab|Subir y bajar|Subir e descer
+吊环|Hanging ring|吊り輪|매달린 고리|Anneau suspendu|Hängering|Anillo colgante|Anel suspenso
+吊篮|Gondola|ゴンドラ|곤돌라|Nacelle|Gondel|Barquilla|Cesto
+圆窗|Round window|丸窓|둥근 창|Oculus|Rundfenster|Óculo|Óculo
+塔内廊|Inner arcade|塔の内廊|탑 안쪽 회랑|Galerie intérieure|Innengang|Galería interior|Galeria interna
+塔阶|Tower steps|塔の階段|탑 계단|Marches de la tour|Turmstufen|Escalinata de la torre|Escadaria da torre
+墨滴|Ink drop|墨の滴|먹방울|Goutte d’encre|Tintentropfen|Gota de tinta|Gota de tinta
+墨鸟|Ink bird|墨の鳥|먹물 새|Oiseau d’encre|Tintenvogel|Pájaro de tinta|Pássaro de tinta
+天光|Skylight|空の光|하늘빛|Lumière du ciel|Himmelslicht|Luz del cielo|Luz do céu
+尖塔|Spire|尖塔|첨탑|Flèche|Turmspitze|Aguja|Pináculo
+尾羽|Tail feathers|尾羽|꼬리깃|Plumes de la queue|Schwanzfedern|Plumas de la cola|Penas da cauda
+屈伸|Flex|屈伸|굽혔다 펴기|Fléchir|Beugen|Flexionar|Flexionar
+展尾|Fan tail|尾を広げる|꼬리 펼치기|Déployer la queue|Schwanz spreizen|Desplegar la cola|Abrir a cauda
+岩座|Rock plinth|岩の台座|바위 받침|Socle rocheux|Felssockel|Base de roca|Base de rocha
+悬石|Floating rock|浮き石|떠 있는 바위|Roche flottante|Schwebender Stein|Roca flotante|Rocha flutuante
+拱廊|Arcade|回廊|아케이드|Arcade|Bogengang|Arquería|Arcada
+摇荡|Swing|揺れる|흔들리기|Osciller|Schwingen|Balanceo|Balançar
+斜坡|Slope|坂道|비탈길|Pente|Hang|Pendiente|Encosta
+暮色|Twilight|薄暮|황혼|Crépuscule|Dämmerung|Crepúsculo|Crepúsculo
+朱鸟|Vermilion bird|朱色の鳥|붉은 새|Oiseau vermeil|Zinnoberroter Vogel|Pájaro rojo|Pássaro vermelho
+枝灯|Branch lamp|枝灯り|가지등|Lampe ramifiée|Astlampe|Lámpara ramificada|Lâmpada ramificada
+栈桥|Footbridge|桟橋|잔교|Passerelle|Steg|Pasarela|Passarela
+气囊|Balloon canopy|気球の袋|기구의 몸체|Enveloppe du ballon|Ballonhülle|Envoltura del globo|Envelope do balão
+浮光|Floating lights|漂う光|떠다니는 빛|Lueurs flottantes|Schwebelichter|Luces flotantes|Luzes flutuantes
+燕尾旗|Forked flag|燕尾旗|갈라진 깃발|Drapeau à deux pointes|Schwalbenschwanzfahne|Bandera de dos puntas|Bandeira de duas pontas
+瓦砾|Rubble|がれき|잔해|Débris|Trümmer|Escombros|Entulho
+疾飞|Swift flight|高速飛行|빠른 비행|Vol rapide|Schnellflug|Vuelo veloz|Voo rápido
+白日|Pale sun|白い太陽|흰 태양|Soleil pâle|Blasse Sonne|Sol pálido|Sol pálido
+石台|Stone platform|石の足場|돌 발판|Plateforme de pierre|Steinplattform|Plataforma de piedra|Plataforma de pedra
+石柱|Stone column|石柱|돌기둥|Colonne de pierre|Steinsäule|Columna de piedra|Coluna de pedra
+石笋|Rock spire|岩の尖塔|바위 첨탑|Aiguille rocheuse|Felsnadel|Aguja de roca|Agulha de rocha
+石足|Stone leg|岩の脚|돌다리|Patte de pierre|Steinbein|Pata de piedra|Perna de pedra
+行宫|Moving palace|移動宮殿|움직이는 궁전|Palais ambulant|Wanderpalast|Palacio andante|Palácio ambulante
+西侧拱门|Western arch|西のアーチ|서쪽 아치|Arche ouest|Westbogen|Arco occidental|Arco oeste
+迎风飘扬|Flutter|風になびく|휘날리기|Flotter au vent|Flattern|Ondear|Tremular
+远丘|Distant hills|遠くの丘|먼 언덕|Collines lointaines|Ferne Hügel|Colinas lejanas|Colinas distantes
+钟楼|Bell tower|鐘楼|종탑|Clocher|Glockenturm|Campanario|Campanário
+闪烁|Twinkle|またたく|반짝이기|Scintiller|Funkeln|Centellear|Cintilar
+陶罐|Clay pot|土器|항아리|Pot de terre|Tontopf|Vasija de barro|Vaso de barro
+随风轻摆|Sway in the breeze|そよ風に揺れる|바람에 흔들리기|Onduler au vent|Im Wind wiegen|Mecerse con la brisa|Balançar com a brisa
+风塔|Wind tower|風の塔|바람의 탑|Tour du vent|Windturm|Torre del viento|Torre do vento
+风标|Wind vane|風見|풍향계|Girouette|Windfahne|Veleta|Cata-vento
+飘移|Drift|漂う|떠다니기|Dériver|Treiben|Flotar|Flutuar
+飞羽|Flight feathers|風切羽|날개깃|Rémiges|Schwungfedern|Plumas de vuelo|Penas de voo
+高架桥|Viaduct|高架橋|고가교|Viaduc|Viadukt|Viaducto|Viaduto
+鸣叫|Call|鳴く|지저귀기|Chanter|Rufen|Cantar|Cantar
+阵风|Gust|突風|돌풍|Rafale|Windstoß|Ráfaga|Rajada

@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Ori and the Blind Forest · TastePixel</title>
+<style>
+html{color-scheme:dark}*{box-sizing:border-box}
+:root{--paper:#0b1b22;--ink:#e3f7f5;--dim:#abbec6;--line:#254049;--current:#90ecd7;--paint:#898b99}
+body{margin:0;color:var(--ink);background:var(--paper);font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans',sans-serif}
+main{height:100vh;height:100dvh;min-height:320px;display:flex;flex-direction:column}
+header,.brand,.tools,.row,.controls,.scene{display:flex;align-items:center;gap:12px}
+header,.row{justify-content:space-between;padding:9px clamp(15px,2vw,38px)}
+header{border-bottom:1px solid var(--line)}
+.brand svg{height:33px;width:33px;color:#79f1de}
+.brand b{font:normal 23px Georgia,serif;letter-spacing:.21em}
+.brand span{border-left:1px solid var(--line);padding-left:17px;font-size:12px;letter-spacing:.045em}
+.brand span,.scene small,#size,nav small,#chapter{color:var(--dim)}
+button,select,a{font:inherit;color:inherit;background:none;text-decoration:none;border:0;cursor:pointer}
+button,a,select{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:9px 12px;font-weight:500;border-radius:8px;white-space:nowrap;min-height:40px}
+button:hover,a:hover,select:hover{background:#15333e}
+button:focus-visible,a:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid #8ff0e6;outline-offset:-2px}
+button,select,#edit{transition:background-color .15s}
+#edit{border:1px solid #43616a}
+select{font-size:13px;max-width:134px}
+svg{display:block;width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+section{position:relative;flex:1;min-height:0;background:#030d11;display:flex;align-items:center;justify-content:center}
+canvas{width:100%;height:100%;display:block;object-fit:contain;cursor:pointer}
+canvas:fullscreen{background:#0d1822}
+[hidden]{display:none!important}
+#failure{max-width:28em;color:#fff;text-align:center;padding:16px;font-size:17px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+.scene{gap:14px}
+#title{font-size:clamp(14px,1.35vw,18px);font-weight:580;text-wrap:balance}
+#title::before{content:'';display:inline-block;width:11px;height:11px;margin:0 10px 2px 0;background:var(--paint);border-radius:50% 40% 55% 45%}
+#position,#size,nav small{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12px;letter-spacing:.045em}
+.controls,.tools{gap:5px}
+.tools{justify-self:end}
+#size{margin-right:15px}
+#play{background:var(--current);color:#06222a;border-radius:30px;min-width:119px}
+#play:hover{background:#b5ffef}
+#play svg{width:17px;height:17px;fill:currentColor;stroke:none}
+nav{display:flex;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#43616a transparent;border-top:1px solid var(--line);gap:5px;padding:5px 1.2vw 7px}
+nav a{font-size:13px;gap:10px;flex:1 0 auto;position:relative}
+nav a[aria-current=true]{background:#204852;color:#cdfffa;font-weight:650}
+nav a[aria-current=true] small{color:#b1ede7}
+#chapter{display:none}
+@media(max-width:900px){#size{display:none}.row{grid-template-columns:minmax(0,1fr) auto auto}.scene{gap:8px}}
+@media(max-width:730px) and (orientation:portrait){
+ main{height:auto;min-height:100dvh}
+ header{padding:7px 11px;gap:4px}
+ .brand{gap:6px}.brand b{font-size:19px}.brand svg{width:24px}.brand span{display:none}
+ #language{max-width:105px}
+ header a,select{padding:7px;font-size:12px}
+ section{flex:none;aspect-ratio:var(--ratio,16/9)}
+ .row{padding:10px 15px 4px;grid-template-columns:1fr auto;gap:8px}
+ .scene{grid-column:1/-1;justify-content:space-between;flex-direction:row-reverse}
+ #title{font-size:17px}
+ .controls,.tools{gap:1px}
+ button{min-height:44px}
+ #play{min-width:96px;padding:8px 10px}
+ #chapter{display:block;font-size:14px;line-height:1.65;margin:0;padding:4px 18px 16px}
+ nav{display:grid;grid-template-columns:1fr;padding:8px 12px;gap:0}
+ nav a{min-height:49px;justify-content:flex-start;white-space:normal;font-size:14px;gap:14px;border-bottom:1px solid var(--line);border-radius:0}
+ nav a[aria-current=true]{border-color:transparent;border-radius:8px}
+ nav a::after{content:'';width:9px;height:9px;margin-left:auto;background:var(--pigment);border-radius:50%;flex-shrink:0}
+}
+@media(max-height:500px) and (orientation:landscape){
+ main{min-height:220px}
+ header,.row{padding:2px 12px}
+ #size,.brand span,nav,#position{display:none}
+ .row{gap:4px}
+ #title{font-size:12px}
+ button,select,#edit{padding:5px 8px;min-height:34px;font-size:12px}
+ #play{min-width:92px}
+}
+@media(max-width:370px){#edit svg{display:none}.tools button{padding:8px}.controls button{padding-inline:7px}}
+@media(max-width:590px){.brand span{display:none}.brand b{font-size:16px}.brand svg{width:20px}#language{max-width:86px}#edit{max-width:145px;white-space:normal;text-align:center}#edit svg{flex-shrink:0}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="brand">
+ <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 32C1 23 6 10 6 10q10 8 12 22Zm0 0Q18 14 31 3Q35 18 18 32Z"/><circle cx="13" cy="7" r="2" fill="currentColor"/></svg>
+ <b>ORI</b><span>TastePixel &nbsp; / &nbsp; Moon Studios</span>
+ </div>
+ <div class="tools">
+ <select id="language" aria-label="Language">
+  <option value="zh" lang="zh">简体中文</option><option value="en" lang="en">English</option>
+  <option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option>
+  <option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option>
+  <option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option>
+ </select>
+ <a id="edit" href="ori-motion.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21l1-6L17 2l5 5L9 20zM14 5l5 5M4 15l5 5"/></svg><span>Edit scene</span></a>
+ </div>
+</header>
+<section>
+ <canvas tabindex="0" role="button" aria-label="Pause"></canvas>
+ <p role="alert" id="failure" hidden></p>
+</section>
+<footer>
+ <div class="row">
+  <div class="scene" aria-live="polite"><small id="position"></small><strong id="title"></strong></div>
+  <div class="controls">
+   <button id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+   <button id="play"><svg viewBox="0 0 20 20" aria-hidden="true"><path/></svg><span></span></button>
+   <button id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+  </div>
+  <div class="tools">
+   <span id="size"></span>
+   <button id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.4 10a9 9 0 1 1 .3 5"/></svg></button>
+   <button id="expand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg></button>
+  </div>
+ </div>
+ <p id="chapter"></p>
+ <nav></nav>
+</footer>
+</main>
+<script src="TastePixelScenes.js"></script>
+<script>
+'use strict'
+const dictionary={
+ zh:['语言','编辑此幕','上一幕','下一幕','播放','暂停','回到首帧','全屏','场景目录','空格暂停或播放，左右键切换场景','无法载入场景。请确认 PLAY.html 与 TastePixelScenes.js 在同一文件夹。'],
+ en:['Language','Edit scene','Previous scene','Next scene','Play','Pause','First frame','Full screen','Scenes','Space to play or pause, arrow keys to change scenes','Could not load the scene. Keep PLAY.html and TastePixelScenes.js in the same folder.'],
+ ja:['言語','編集する','前の場面','次の場面','再生','一時停止','最初のコマ','全画面','場面一覧','スペースで再生と停止、左右キーで場面を切り替え','場面を読み込めません。PLAY.html と TastePixelScenes.js を同じフォルダーに置いてください。'],
+ ko:['언어','장면 편집','이전 장면','다음 장면','재생','일시 정지','첫 프레임','전체 화면','장면 목록','스페이스바로 재생 또는 일시 정지, 화살표로 장면 전환','장면을 열 수 없습니다. PLAY.html과 TastePixelScenes.js를 같은 폴더에 두세요.'],
+ fr:['Langue','Modifier','Scène précédente','Scène suivante','Lecture','Pause','Première image','Plein écran','Scènes','Espace pour lire ou suspendre, flèches pour changer de scène','Scène indisponible. Placez PLAY.html et TastePixelScenes.js dans le même dossier.'],
+ de:['Sprache','Bearbeiten','Vorige Szene','Nächste Szene','Abspielen','Pause','Erstes Bild','Vollbild','Szenen','Leertaste für Wiedergabe oder Pause, Pfeiltasten für Szenenwechsel','Szene nicht geladen. Lege PLAY.html und TastePixelScenes.js in denselben Ordner.'],
+ es:['Idioma','Editar escena','Escena anterior','Escena siguiente','Reproducir','Pausa','Primer fotograma','Pantalla completa','Escenas','Espacio para reproducir o pausar, flechas para cambiar de escena','No se pudo cargar la escena. Guarda PLAY.html y TastePixelScenes.js en la misma carpeta.'],
+ pt:['Idioma','Editar cena','Cena anterior','Próxima cena','Reproduzir','Pausa','Primeiro quadro','Tela cheia','Cenas','Espaço para reproduzir ou pausar e setas para trocar de cena','Não foi possível carregar a cena. Mantenha PLAY.html e TastePixelScenes.js na mesma pasta.']
+}
+const scenes=/*SCENES*/
+const titles=/*TITLES*/
+const $=id=>document.getElementById(id)
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),nav=document.querySelector('nav')
+const library=globalThis.TastePixelScenes
+const keys=library?.keys||[],format=n=>String(n).padStart(2,'0')
+const palette=['#63ebda','#e7b962','#ffe485','#cb96fb','#93ccfa','#a1db87']
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+const languageKey='tastepixel-editor-language'
+function initialLanguage(){
+  let saved
+  try{saved=localStorage.getItem(languageKey)}catch{}
+  for(const code of [new URLSearchParams(location.search).get('lang'),saved,...(navigator.languages||[]),navigator.language]){
+    const base=code?.toLowerCase().split(/[-_]/)[0]
+    if(Object.hasOwn(dictionary,base))return base
+  }
+  return 'en'
+}
+let lang=initialLanguage(),film,index=-1,running=!reduced.matches,elapsed=0,previous=0,request=0
+const links=keys.map((key,i)=>{
+  const a=document.createElement('a')
+  a.href='#'+key
+  a.style.setProperty('--pigment',palette[i])
+  a.append(document.createElement('small'),document.createElement('span'))
+  a.firstChild.textContent=format(i+1)
+  a.onclick=()=>window.scrollTo(0,0)
+  nav.append(a)
+  return a
+})
+function updatePlay(){
+  const action=dictionary[lang][running?5:4]
+  $('play').lastElementChild.textContent=action
+  $('play').querySelector('path').setAttribute('d',running?'M4 3h4v14H4ZM12 3h4v14h-4Z':'M5 2L18 10L5 18Z')
+  canvas.setAttribute('aria-label',scenes[lang][index][0]+' · '+action)
+}
+function localize(){
+  const t=dictionary[lang]
+  document.documentElement.lang=lang
+  $('language').value=lang
+  $('edit').lastElementChild.textContent=t[1]
+  const labels={language:0,prev:2,next:3,reset:6,expand:7}
+  for(const [id,i] of Object.entries(labels)){
+    $(id).title=t[i]
+    $(id).setAttribute('aria-label',t[i])
+  }
+  $('failure').hidden=!!film
+  canvas.hidden=document.querySelector('footer').hidden=$('edit').hidden=!film
+  if(!film){
+    $('failure').textContent=t[10]
+    return
+  }
+  canvas.title=t[9]
+  nav.setAttribute('aria-label',t[8])
+  links.forEach((a,i)=>{
+    a.lastChild.textContent=scenes[lang][i][0]
+    a.setAttribute('aria-current',String(i===index))
+  })
+  const current=links[index]
+  if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft=current.offsetLeft-(nav.clientWidth-current.offsetWidth)/2
+  const [title,hint]=scenes[lang][index]
+  document.title=titles[lang]+' · '+title+' | TastePixel'
+  $('title').textContent=title
+  $('chapter').textContent=hint
+  $('edit').href='ori-motion.html?lang='+lang+'#'+film.key
+  updatePlay()
+}
+function frame(now){
+  elapsed+=Math.max(0,Math.min(140,now-previous))
+  previous=now
+  film.draw(ctx,elapsed)
+  request=requestAnimationFrame(frame)
+}
+function schedule(){
+  cancelAnimationFrame(request)
+  previous=performance.now()
+  if(running&&film&&!document.hidden)request=requestAnimationFrame(frame)
+  if(film)updatePlay()
+}
+function openScene(){
+  const next=Math.max(0,keys.indexOf(location.hash.slice(1)))
+  if(index===next)return
+  cancelAnimationFrame(request)
+  index=next
+  film=null
+  try{
+    if(library)film=library.create(keys[index])
+    if(film){
+      elapsed=0
+      canvas.width=film.width
+      canvas.height=film.height
+      document.documentElement.style.setProperty('--ratio',film.width+'/'+film.height)
+      document.documentElement.style.setProperty('--paint',palette[index])
+      $('position').textContent=format(index+1)+' / '+keys.length
+      $('size').textContent=film.width+' × '+film.height
+      film.draw(ctx,0)
+    }
+  }catch(error){console.error(error);film=null}
+  localize()
+  schedule()
+}
+function change(delta){
+  if(film)location.hash=keys[(index+delta+keys.length)%keys.length]
+}
+$('language').onchange=()=>{
+  lang=$('language').value
+  try{localStorage.setItem(languageKey,lang)}catch{}
+  localize()
+}
+$('prev').onclick=()=>change(-1)
+$('next').onclick=()=>change(1)
+$('play').onclick=canvas.onclick=()=>{running=!running;schedule()}
+$('reset').onclick=()=>{running=false;elapsed=0;film.draw(ctx,0);schedule()}
+$('expand').hidden=!document.fullscreenEnabled
+$('expand').onclick=async()=>{
+  try{await canvas.requestFullscreen()}catch{$('expand').hidden=true}
+}
+document.onkeydown=e=>{
+  if(!film||e.target.tagName==='SELECT'||e.altKey||e.ctrlKey||e.metaKey)return
+  if(e.code==='ArrowLeft'||e.code==='ArrowRight'){
+    e.preventDefault()
+    if(!e.repeat)change(e.code==='ArrowRight'?1:-1)
+  }
+  if((e.code==='Space'&&!e.target.closest('button,a'))||(e.code==='Enter'&&e.target===canvas)){
+    e.preventDefault()
+    if(!e.repeat)canvas.click()
+  }
+}
+addEventListener('hashchange',openScene)
+document.addEventListener('visibilitychange',schedule)
+reduced.addEventListener('change',()=>{running=!reduced.matches;schedule()})
+openScene()
+</script>
+</body>
+</html>

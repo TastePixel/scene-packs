@@ -1,0 +1,43 @@
+沼泽深处|Marsh depths|沼の奥|늪 깊은 곳|Profondeurs du marais|Tiefen des Sumpfs|Fondo de la ciénaga|Fundo do pântano
+雾中盘根|Roots in the mist|霧の中の根|안개 속 나무뿌리|Racines dans la brume|Wurzeln im Nebel|Raíces en la niebla|Raízes na névoa
+雾中斜照|Slanting rays|霧に差す光|비스듬한 햇살|Rayons obliques|Schräges Licht|Rayos oblicuos|Raios oblíquos
+弧形树干|Arching trunk|弧を描く幹|굽은 나무줄기|Tronc courbé|Gebogener Stamm|Tronco arqueado|Tronco curvo
+下层绿雾|Low green mist|低い緑の霧|낮은 초록 안개|Brume verte au sol|Grüner Bodennebel|Niebla verde baja|Névoa verde rasteira
+缠绕横藤|Entwined vines|絡み合うつる|얽힌 덩굴|Lianes entrelacées|Verschlungene Ranken|Lianas entrelazadas|Cipós entrelaçados
+右侧分叉古木|Forked tree on the right|右の二股の古木|오른쪽 갈라진 고목|Arbre fourchu à droite|Astgabel rechts|Árbol bifurcado a la derecha|Árvore bifurcada à direita
+垂藤|Hanging vine|垂れ下がるつる|늘어진 덩굴|Liane suspendue|Hängeranke|Liana colgante|Cipó pendente
+垂藤摇摆|Vine sway|つるの揺れ|덩굴 흔들기|Balancement de la liane|Rankenschwung|Vaivén de la liana|Balanço do cipó
+左上枯木台|Upper left stump|左上の切り株|왼쪽 위 그루터기|Souche en haut à gauche|Baumstumpf oben links|Tocón superior izquierdo|Toco superior esquerdo
+弯角尖刺|Hooked thorns|かぎ状のトゲ|갈고리 가시|Épines crochues|Hakendornen|Espinas curvas|Espinhos curvos
+沼泽石柱|Marsh pillar|沼の石柱|늪 돌기둥|Pilier du marais|Sumpfpfeiler|Pilar del pantano|Pilar do pântano
+沼泽高台|Marsh perch|沼の高台|늪의 높은 바위|Promontoire du marais|Fels im Sumpf|Peñasco del pantano|Rochedo do pântano
+石台边刺|Rim thorns|足場の縁のトゲ|발판 가장자리 가시|Épines du rebord|Randdornen|Espinas del borde|Espinhos da borda
+紫焰喷射兽|Violet spitter|紫炎を吐く獣|보랏빛 불꽃 괴물|Cracheur violet|Violetter Spucker|Escupidor violeta|Cuspidor violeta
+蓄力喷吐|Charge and spit|溜めて吐く|충전 후 내뿜기|Charger et cracher|Aufladen und spucken|Cargar y escupir|Carregar e cuspir
+紫焰弹道|Violet fireball|紫の火球|보라 화염구|Boule de feu violette|Violetter Feuerball|Bola de fuego violeta|Bola de fogo violeta
+坠落光丝|Falling light strands|落下の光跡|낙하 빛줄기|Filaments de chute|Fallende Lichtfäden|Hilos de luz en caída|Fios de luz em queda
+坠光流动|Light cascade|流れ落ちる光|쏟아지는 빛|Cascade de lumière|Lichtkaskade|Cascada de luz|Cascata de luz
+沼焰|Marsh flame|沼の炎|늪 불꽃|Flamme du marais|Sumpfflamme|Llama del pantano|Chama do pântano
+沼焰升腾|Rising flame|立ち上る炎|피어오르는 불꽃|Flamme montante|Aufsteigende Flamme|Llama ascendente|Chama ascendente
+沼泽浮萤|Marsh fireflies|沼の蛍|늪 반딧불이|Lucioles du marais|Glühwürmchen im Sumpf|Luciérnagas del pantano|Vaga-lumes do pântano
+散点浮游|Firefly drift|蛍の漂い|반딧불이 유영|Vol des lucioles|Schwebende Glühwürmchen|Vuelo de luciérnagas|Voo dos vaga-lumes
+近处暗藤|Dark foreground vine|手前の暗いつる|앞쪽의 어두운 덩굴|Liane sombre au premier plan|Dunkle Ranke vorn|Liana oscura cercana|Cipó escuro próximo
+林间天隙|Forest opening|木々の隙間|숲의 틈새|Trouée dans la forêt|Waldlichtung|Claro del bosque|Clareira
+幽暗树洞|Dark tree hollow|暗い木のうろ|어두운 나무 구멍|Creux obscur|Dunkle Baumhöhle|Hueco sombrío|Oco sombrio
+洞口巨木|Tree at the entrance|洞口の大木|동굴 입구의 거목|Arbre à l’entrée|Baum am Eingang|Árbol de la entrada|Árvore na entrada
+洞顶岩层|Cave ceiling|洞窟の天井|동굴 천장|Voûte rocheuse|Höhlendecke|Techo de la cueva|Teto da caverna
+琥珀棘丛|Amber briars|琥珀色の茨|호박빛 가시덤불|Ronces ambrées|Bernsteindornen|Zarzas ámbar|Espinheiros âmbar
+林下草甸|Forest floor|林床の草地|숲속 풀밭|Herbe du sous-bois|Waldwiese|Pradera del bosque|Relva da floresta
+蓝色棘荚|Blue thorn pod|青いトゲのさや|푸른 가시 꼬투리|Capsule épineuse bleue|Blaue Dornenkapsel|Vaina azul espinosa|Vagem azul espinhosa
+棘荚舒张|Unfurl spines|トゲを広げる|가시 펼치기|Déployer les épines|Stacheln spreizen|Abrir las espinas|Abrir os espinhos
+承托树根|Supporting root|支え根|받침 뿌리|Racine de soutien|Stützwurzel|Raíz de apoyo|Raiz de apoio
+苔面步道|Mossy path|苔むした小道|이끼 오솔길|Sentier moussu|Moospfad|Sendero musgoso|Trilha de musgo
+洞顶悬叶|Overhead foliage|天井の葉|천장의 잎|Feuillage suspendu|Laub am Gewölbe|Follaje superior|Folhagem suspensa
+低垂叶串|Trailing foliage|垂れ下がる葉|늘어진 잎|Guirlande de feuilles|Blattranke|Rama de hojas colgantes|Folhas pendentes
+悬叶轻摇|Leaf sway|葉の揺れ|잎사귀 흔들기|Balancement des feuilles|Blattschwung|Balanceo de hojas|Balanço das folhas
+绯色层菌|Scarlet shelf fungus|緋色のキノコ|붉은 선반버섯|Polypore écarlate|Scharlachroter Baumpilz|Hongo escarlata|Fungo escarlate
+窄道冷光|Cool path light|小道の冷光|좁은 길의 푸른 빛|Lueur froide du sentier|Kühles Licht am Pfad|Luz fría del sendero|Luz fria da trilha
+天隙浮尘|Dust in the clearing|木漏れ日の塵|햇살 속 먼지|Poussière de la clairière|Staub in der Lichtung|Polvo del claro|Poeira na clareira
+光尘轻浮|Dust drift|光の粒の漂い|빛가루 떠다니기|Poussière en suspension|Staubschweben|Polvo flotante|Poeira flutuante
+近景暗枝|Dark foreground bough|手前の暗い枝|앞쪽의 어두운 가지|Branche sombre au premier plan|Dunkler Ast vorn|Rama oscura cercana|Galho escuro próximo
+沼泽前景|Marsh foreground|沼の前景|늪 전경|Marais au premier plan|Sumpf im Vordergrund|Primer plano del pantano|Pântano em primeiro plano

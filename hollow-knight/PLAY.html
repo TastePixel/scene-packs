@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>空洞骑士 · 场景放映 | TastePixel</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--line:#263041;--muted:#a3b3ca;--ice:#c7dfff}
+body{margin:0;background:#090d15;color:#eef3ff;font:14px/1.45 system-ui,-apple-system,'PingFang SC',sans-serif}
+main{display:flex;flex-direction:column;height:100svh;min-height:300px}
+header,footer,nav,aside,.brand{display:flex;align-items:center;gap:10px}
+header,footer{justify-content:space-between;padding:12px 2.2vw}
+header{border-bottom:1px solid var(--line)}
+b{font-size:19px;letter-spacing:-.04em}
+i{color:#8fb7ff;font-style:normal}
+span{color:var(--muted)}
+#title{border-left:1px solid #414a5c;margin-left:7px;padding-left:18px}
+a,button{background:none;color:var(--ice);font:inherit;border:0;text-decoration:none;cursor:pointer;border-radius:7px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:6px;padding:8px 12px;min-height:38px}
+a:hover,button:hover{background:#222f42;color:white}
+#play{background:var(--ice);color:#0d1c34;font-weight:600}
+#play:hover{background:#edf5ff}
+section{flex:1;min-height:0;background:black;display:flex;align-items:center;justify-content:center}
+canvas{display:block;object-fit:contain;width:100%;height:100%;cursor:pointer}
+canvas:focus-visible{outline:2px solid var(--ice);outline-offset:-2px}
+footer{border-top:1px solid var(--line)}
+nav{gap:4px;flex-wrap:wrap;justify-content:center}
+nav a{color:#a6b6ce}
+nav a[aria-current=true]{background:#263751;color:white}
+nav small{opacity:.6;font-variant-numeric:tabular-nums}
+#position{min-width:54px;font-variant-numeric:tabular-nums}
+svg{width:18px;height:18px}
+#chapter,nav em{display:none}
+#hud[aria-pressed=true]{box-shadow:inset 0 0 0 1px #4e6080}
+[hidden]{display:none!important}
+@media(max-width:960px){nav small,#position{display:none}footer{justify-content:center;gap:4px}nav a{padding-inline:8px}}
+@media(max-width:745px){header,footer{padding:6px 10px}header .brand span,#title{display:none}footer{flex-direction:column;gap:6px}nav{width:100%}nav a{font-size:13px;flex:1;padding:5px 7px;min-height:36px}#play,#expand,#reset{min-height:44px}aside{gap:6px}b{font-size:17px}header a{padding:6px}}
+@media(max-width:490px){nav a{flex-basis:30%}#title{display:inline;font-size:12px;margin-left:0;padding-left:9px}}
+@media(max-height:500px) and (orientation:landscape){header,#reset,nav small,#position{display:none}footer{padding:3px 6px;flex-direction:row}nav a{font-size:12px;padding:3px}#play,#expand{min-height:36px}}
+@media(max-width:745px) and (orientation:portrait){
+  main{height:auto;min-height:100svh;justify-content:flex-start}
+  section{flex:none;aspect-ratio:16/9}
+  footer{padding:8px 16px 18px;align-items:stretch}
+  aside{order:-2;justify-content:center}
+  #chapter{display:block;order:-1;margin:7px 0 14px;color:var(--muted);font-size:13px;line-height:1.65}
+  #chapter b{color:white;display:block;font-size:19px;margin-bottom:3px}
+  nav{display:grid;grid-template-columns:1fr;gap:0}
+  nav a{display:flex;justify-content:flex-start;gap:14px;min-height:51px;padding:8px 12px;border-top:1px solid var(--line);border-radius:0;font-size:14px}
+  nav small,nav em{display:block;font:inherit;color:var(--muted)}
+  nav em{font-size:12px;margin-left:auto}
+  nav a[aria-current=true]{border-radius:8px;border-color:transparent}
+  #title{display:none}
+}
+@media(min-width:746px),(orientation:landscape){
+  nav{flex:1;min-width:0;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:thin;scrollbar-color:#445370 transparent;scroll-padding-inline:16px}
+  nav a{flex:none}
+  #chapter{display:none}
+  section{width:100%}
+  nav a{min-height:36px}
+}
+@media(max-width:745px) and (orientation:portrait){nav a{flex-basis:auto}nav a small{flex:none}}
+</style>
+<main>
+<header>
+ <div class="brand"><b>Taste<i>Pixel</i></b><span> / Hollow Knight</span><strong id="title"></strong></div>
+ <a id="edit" href="hollow-knight-motion.html">编辑此场景 ↗</a>
+</header>
+<section><canvas tabindex="0" role="button" aria-label="切换播放" title="空格暂停，左右键切换场景"></canvas></section>
+<footer>
+ <span id="position"></span>
+ <nav aria-label="切换场景"></nav>
+ <div id="chapter" aria-live="polite"></div>
+ <aside>
+  <button id="reset" title="回到首帧" aria-label="回到首帧"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9a8.5 8.5 0 1 1 0 7 M4 3v6h6"/></svg></button>
+  <button id="play"></button>
+  <button id="hud" aria-pressed="true" title="显示或隐藏左上角的面具和灵魂容器">界面</button>
+  <button id="expand" aria-label="全屏" title="全屏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+ </aside>
+</footer>
+</main>
+<script src="TastePixelScenes.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id), cv=document.querySelector('canvas')
+const ctx=cv.getContext('2d'),{keys,names,create}=TastePixelScenes
+const two=n=>String(n).padStart(2,'0')
+const hints=[
+  ['长椅与路灯','小骑士坐在长椅上，两只灯蛾各自绕灯盘旋。编辑时可单独调整长者鞠躬的节奏。'],
+  ['湖桥与飞刃','湖面有两条独立轨道，分别控制水纹和泡沫。选中桥上的苔藓骑士，还可以切换到突刺或举盾。'],
+  ['雨中交锋','留意雨线后方的长枪哨兵。小骑士转身挥斩时，月牙刀光会跟着出手的位置变化。'],
+  ['水晶冲刺','冲刺的拖尾与小骑士分层。关闭联动后，可以单独调整尾焰的方向和亮度。'],
+  ['重锤与斩击','看锤柄与护手如何一起转动。打开编辑器，切换到收锤戒备，比较两种姿势的重心。'],
+  ['拱廊与悬藤','前景悬藤和远处枝叶的摆动周期各不相同。两只飞虫可以分别调整振翅速度。'],
+  ['绯红舞台','观察格林扬起披风时的轮廓，再切换俯身谢幕，比对两段动作的停顿。'],
+  ['刺蜂与蜂房','刺蜂先在发光的蜂房前悬停。切换到俯冲，观察长刺的朝向和翅膀的节拍。'],
+  ['下劈与反弹','小骑士的下劈与粉色弹跳光迹分层，可以单独查看挥击的弧度。'],
+  ['水母与触须','从悬浮换到上升，比较水母收紧身体前后触须的走向。'],
+  ['巨虫与笼架','笼架挡在小骑士身前。切换巨虫的动作，比较头部和身体的转动。'],
+  ['斗士与飞弹','左侧的斗士可切换挥刃和架刀。留意飞弹经过时前景与看台的亮度。'],
+  ['地图与站点','两条站点轨道呈现不同的光圈效果。可以将站点和地图线框分开查看。'],
+  ['收藏与槽位','切换蓝色护符的扫光和装备脉冲，观察图标边缘亮度如何变化。'],
+  ['古董店对白','在柜台后找到勒姆，试试讲述和倾听两个动作。上方文字有独立图层。'],
+  ['蓝蝶与浮台','发光的蓝蝶分布在高低不同的平台旁。可单独调整一只蝴蝶的振翅节奏。'],
+  ['笔锋与颜料','从蓄势到挥笔，对照画家和颜料轨迹的位移。'],
+  ['宽幅冲锋','留意巨型苔藓冲锋者的起伏，以及下方小骑士向相反方向冲刺时的黑色拖尾。']
+]
+const tabs=keys.map((k,i)=>{
+  const a=document.createElement('a')
+  a.href='#'+k
+  a.innerHTML='<small>'+two(i+1)+'</small>'+names[k]+'<em>'+hints[i][0]+'</em>'
+  document.querySelector('nav').append(a)
+  return a
+})
+let film, elapsed=0, previous=0,raf=0,withHud=true
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+let running=!reduced.matches
+function tick(now){
+  if(now-previous>=32){
+    if(previous)elapsed+=Math.min(160,now-previous)
+    previous=now
+    film.draw(ctx,elapsed)
+  }
+  raf=requestAnimationFrame(tick)
+}
+function update(){
+  cancelAnimationFrame(raf);previous=0
+  if(running&&!document.hidden)raf=requestAnimationFrame(tick)
+  $('play').textContent=running?'Ⅱ　暂停':'▶　播放'
+  cv.setAttribute('aria-label',names[film.key]+(running?'，点击暂停':'，点击播放'))
+}
+function openScene(){
+  const [id,obj,clip]=location.hash.slice(1).split('/')
+  const key=keys.includes(id)?id:keys[0]
+  film=create(key)
+  const t=film.ids.get(obj)
+  if(t&&Object.hasOwn(t.names,clip)){t.cfg.active=clip;film.sync(t,clip)}
+  cv.width=film.width;cv.height=film.height
+  $('edit').href='hollow-knight-motion.html#'+key
+  $('title').textContent=names[key]
+  $('chapter').innerHTML='<b>'+two(keys.indexOf(key)+1)+'　'+names[key]+'</b>'+hints[keys.indexOf(key)][1]
+  $('position').textContent=two(keys.indexOf(key)+1)+' / '+two(keys.length)
+  tabs.forEach((a,i)=>a.setAttribute('aria-current',String(key===keys[i])))
+  document.title=names[key]+' · 空洞骑士 | TastePixel'
+  const nav=document.querySelector('nav'),chosen=tabs[keys.indexOf(key)]
+  if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft+=chosen.getBoundingClientRect().left-nav.getBoundingClientRect().left-(nav.clientWidth-chosen.clientWidth)/2
+  if(matchMedia('(max-width:745px) and (orientation:portrait)').matches)window.scrollTo(0,0)
+  $('hud').hidden=!film.ids.has('crest')
+  elapsed=0;drawHud();update()
+}
+function drawHud(){
+  for(const t of film.layers)if(film.categories[t.type]==='界面'&&!['dialogue','charms'].includes(film.key))t.cfg.visible=withHud
+  $('hud').setAttribute('aria-pressed',String(withHud))
+  film.draw(ctx,elapsed)
+}
+$('hud').onclick=()=>{withHud=!withHud;drawHud()}
+$('play').onclick=cv.onclick=()=>{running=!running;update()}
+$('reset').onclick=()=>{running=false;elapsed=0;film.draw(ctx,0);update()}
+$('expand').hidden=!document.fullscreenEnabled
+$('expand').onclick=async()=>{try{await cv.requestFullscreen()}catch{$('expand').hidden=true}}
+document.onkeydown=e=>{
+  if(e.code==='Space'||(e.code==='Enter'&&e.target===cv)){
+    e.preventDefault();if(!e.repeat)cv.click()
+  }else if(['ArrowLeft','ArrowRight'].includes(e.code)){
+    e.preventDefault()
+    location.hash=keys[(keys.indexOf(film.key)+keys.length+(e.code==='ArrowRight'?1:-1))%keys.length]
+  }
+}
+addEventListener('hashchange',openScene)
+document.addEventListener('visibilitychange',update)
+reduced.addEventListener('change',()=>{running=!reduced.matches;update()})
+openScene()
+</script>
+</html>

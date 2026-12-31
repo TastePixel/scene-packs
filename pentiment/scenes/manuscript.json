@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "name": "蓝金手抄本",
+  "size": [1920,1080],
+  "style": {"paper":0.7},
+  "objects": [
+    {"id":"paper","type":"folioPaper","x":0,"y":0},
+    {"id":"script","type":"bookScript","x":960,"y":0},
+    {"id":"frame","type":"lapis","x":181,"y":24},
+    {"id":"cloud1","type":"clouds","x":200,"y":306,"seed":2008},
+    {"id":"cloud2","type":"clouds","x":200,"y":393,"seed":48862},
+    {"id":"cloud3","type":"clouds","x":200,"y":487,"seed":95716},
+    {"id":"cloud4","type":"clouds","x":200,"y":572,"seed":142570},
+    {"id":"cloud5","type":"clouds","x":200,"y":676,"seed":189424},
+    {"id":"cloud6","type":"clouds","x":200,"y":797,"seed":236278},
+    {"id":"cloud7","type":"clouds","x":200,"y":892,"seed":283132},
+    {"id":"ladder1","type":"ladder","x":451,"y":272,"seed":422},
+    {"id":"ladder2","type":"ladder","x":646,"y":385,"seed":1345},
+    {"id":"ladder3","type":"ladder","x":441,"y":471,"seed":10},
+    {"id":"ladder4","type":"ladder","x":684,"y":574,"seed":1123},
+    {"id":"ladder5","type":"ladder","x":351,"y":664,"seed":97},
+    {"id":"ladder6","type":"ladder","x":727,"y":754,"seed":1057},
+    {"id":"ladder7","type":"ladder","x":313,"y":883,"seed":89},
+    {"id":"stars","type":"stars","x":220,"y":63},
+    {"id":"gold-king","type":"pantocrator","x":783,"y":148},
+    {"id":"illuminata","type":"illuminata","x":370,"y":418},
+    {"id":"scholar","type":"folioArtist","x":790,"y":547},
+    {"id":"lady","type":"ladderLady","x":294,"y":790},
+    {"id":"bishop","type":"cardinal","x":814,"y":861},
+    {"id":"nun-scroll","type":"nunScroll","x":172,"y":205}
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "zh": [
+    [
+      "瀑布与碧潭",
+      "观察左侧瀑布落进水潭时的飞沫和气泡。"
+    ],
+    [
+      "垂藤交锋",
+      "看右侧的紫色光弹怎样穿过垂藤。"
+    ],
+    [
+      "金色洞池",
+      "右边的浮石与脚下的涟漪同步起伏。"
+    ],
+    [
+      "荆棘深坑",
+      "打开编辑器，对比右侧孢子的两种动作。"
+    ],
+    [
+      "白苔斜桥",
+      "暂停查看奥日的脚和斜桥的接触点。"
+    ],
+    [
+      "荆棘窄道",
+      "在编辑器中切换轻跑和起跳，观察赛安的跟随轨迹。"
+    ]
+  ],
+  "en": [
+    [
+      "Waterfall pool",
+      "Follow the spray and bubbles below the falls."
+    ],
+    [
+      "Vine crossing",
+      "Watch the violet shot travel past the vines."
+    ],
+    [
+      "Golden grotto",
+      "The floating stone moves with the ripples below it."
+    ],
+    [
+      "Thorn pit",
+      "Compare the spore’s two motions in the editor."
+    ],
+    [
+      "White moss bridge",
+      "Pause to see where Ori’s foot meets the bridge."
+    ],
+    [
+      "Thorn ledge",
+      "Switch from running to jumping to see how Sein follows."
+    ]
+  ],
+  "ja": [
+    [
+      "滝と碧い池",
+      "左の滝つぼの水しぶきと泡に注目。"
+    ],
+    [
+      "垂れ藤の攻防",
+      "紫の光弾がつるを横切る様子を見てみよう。"
+    ],
+    [
+      "黄金の洞窟池",
+      "浮き石と下の波紋が一緒に揺れます。"
+    ],
+    [
+      "いばらの深穴",
+      "エディターで右の胞子の二つの動きを比べよう。"
+    ],
+    [
+      "白苔の斜橋",
+      "一時停止してオリの足と橋の接点を確認しよう。"
+    ],
+    [
+      "いばらの細道",
+      "走りから跳躍に変えてセインの軌道を見よう。"
+    ]
+  ],
+  "ko": [
+    [
+      "폭포와 푸른 연못",
+      "왼쪽 폭포 아래의 물보라와 거품을 살펴보세요."
+    ],
+    [
+      "덩굴 사이의 대치",
+      "보랏빛 탄환이 덩굴을 지나는 모습을 보세요."
+    ],
+    [
+      "황금 동굴 연못",
+      "오른쪽의 돌과 물결이 함께 움직여요."
+    ],
+    [
+      "가시 구덩이",
+      "편집기에서 오른쪽 포자의 두 동작을 비교해 보세요."
+    ],
+    [
+      "흰 이끼 다리",
+      "일시 정지하고 오리의 발이 다리에 닿는 곳을 보세요."
+    ],
+    [
+      "가시 오솔길",
+      "달리기에서 점프로 바꾸고 세인의 움직임을 보세요."
+    ]
+  ],
+  "fr": [
+    [
+      "Bassin de la cascade",
+      "Observez les embruns et les bulles au pied de la cascade."
+    ],
+    [
+      "Duel entre les lianes",
+      "Suivez le projectile violet entre les lianes."
+    ],
+    [
+      "Grotte dorée",
+      "La pierre flotte au rythme des ondulations."
+    ],
+    [
+      "Gouffre épineux",
+      "Comparez les deux mouvements de la spore dans l’éditeur."
+    ],
+    [
+      "Pont de mousse blanche",
+      "Faites une pause pour voir où le pied d’Ori touche le pont."
+    ],
+    [
+      "Sentier épineux",
+      "Passez de la course au saut pour suivre la trajectoire de Sein."
+    ]
+  ],
+  "de": [
+    [
+      "Wasserfall am See",
+      "Beobachte Gischt und Blasen am Wasserfall."
+    ],
+    [
+      "Duell im Lianenhain",
+      "Verfolge das violette Geschoss durch die Lianen."
+    ],
+    [
+      "Goldene Grotte",
+      "Der Stein bewegt sich im Takt der Wellen."
+    ],
+    [
+      "Dornenschlucht",
+      "Vergleiche die zwei Sporenbewegungen im Editor."
+    ],
+    [
+      "Weiße Moosbrücke",
+      "Halte an und prüfe, wo Oris Fuß die Brücke berührt."
+    ],
+    [
+      "Dornenpfad",
+      "Wechsle vom Laufen zum Sprung und beobachte Sein."
+    ]
+  ],
+  "es": [
+    [
+      "Poza de la cascada",
+      "Observa la espuma y las burbujas bajo la cascada."
+    ],
+    [
+      "Duelo entre lianas",
+      "Sigue el proyectil violeta entre las lianas."
+    ],
+    [
+      "Gruta dorada",
+      "La roca flota al ritmo de las ondas."
+    ],
+    [
+      "Foso de espinas",
+      "Compara los dos movimientos de la espora en el editor."
+    ],
+    [
+      "Puente de musgo blanco",
+      "Pausa para ver dónde pisa Ori el puente."
+    ],
+    [
+      "Paso de espinas",
+      "Cambia de correr a saltar y observa cómo sigue Sein a Ori."
+    ]
+  ],
+  "pt": [
+    [
+      "Lago da cachoeira",
+      "Observe os respingos e as bolhas sob a cachoeira."
+    ],
+    [
+      "Duelo entre cipós",
+      "Siga o disparo violeta entre os cipós."
+    ],
+    [
+      "Gruta dourada",
+      "A pedra flutua ao ritmo das ondulações."
+    ],
+    [
+      "Fosso de espinhos",
+      "Compare os dois movimentos do esporo no editor."
+    ],
+    [
+      "Ponte de musgo branco",
+      "Pause para ver onde Ori pisa na ponte."
+    ],
+    [
+      "Trilha de espinhos",
+      "Alterne entre correr e saltar e observe como Sein acompanha Ori."
+    ]
+  ]
+}

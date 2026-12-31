@@ -1,0 +1,66 @@
+{
+  "zh": [
+    ["红帆愚人船", "沿着风神吹出的金线，看红帆怎样鼓起。"],
+    ["蓝金手抄本", "越过一层层云梯，找找合手的修女和手捧书卷的学者。"],
+    ["村口握爪", "画师单膝跪下，掌心托住猎犬的前爪。"],
+    ["烛光抄写室", "烛火轻晃，修士们伏在斜桌前落笔。"],
+    ["纺线工坊", "从织工指尖的细线一路看到垂在膝前的纺锤。"],
+    ["彩绘词条", "看看书页边上的灰猫、长腿异鸟和斑点蟾蜍。"]
+  ],
+  "en": [
+    ["Ship of fools", "Follow the golden gusts as they fill the red sail."],
+    ["Blue and gold manuscript", "Look among the ladders for the nun and the scholar holding a book."],
+    ["A paw in the village", "The painter kneels to take the hound’s paw in his hand."],
+    ["Candlelit scriptorium", "By flickering candlelight, the monks write at their sloping desks."],
+    ["Spinning room", "Trace the thread from each spinner’s fingers down to her spindle."],
+    ["Illuminated glossary", "Spot the grey cat, the long-legged bird and the spotted toad in the margins."]
+  ],
+  "ja": [
+    ["赤い帆の愚者の船", "風の神々が吹く金色の風が、赤い帆を膨らませます。"],
+    ["青と金の写本", "雲のはしごの間にいる修道女と、本を抱えた学者を探してみましょう。"],
+    ["村の入り口でお手", "画家が片膝をつき、猟犬の前足を手のひらで受け止めます。"],
+    ["灯火の写字室", "ろうそくの火が揺れる中、修道士たちが傾斜した机で筆を走らせます。"],
+    ["糸紡ぎの工房", "指先の糸をたどると、膝の前に紡錘が下がっています。"],
+    ["彩飾された用語集", "ページの余白に灰色の猫、脚の長い鳥、斑点のあるヒキガエルがいます。"]
+  ],
+  "ko": [
+    ["붉은 돛의 바보들의 배", "바람의 신들이 불어낸 금빛 바람이 붉은 돛을 부풀려요."],
+    ["청금빛 필사본", "구름 사다리 사이에서 수녀와 책을 든 학자를 찾아보세요."],
+    ["마을 어귀의 악수", "화가가 한쪽 무릎을 꿇고 사냥개의 앞발을 손바닥에 받아요."],
+    ["촛불 아래 필사실", "촛불이 흔들리는 가운데 수도사들이 경사진 책상에서 글을 써요."],
+    ["실 잣는 공방", "손끝의 실을 따라 무릎 앞에 매달린 가락을 살펴보세요."],
+    ["채색 용어집", "책 가장자리에서 회색 고양이와 다리가 긴 새, 점박이 두꺼비를 찾아보세요."]
+  ],
+  "fr": [
+    ["La Nef des fous", "Suivez les filets d’or du vent qui gonfle la voile rouge."],
+    ["Manuscrit bleu et or", "Parmi les échelles, repérez la religieuse et l’érudit qui tient un livre."],
+    ["Une patte tendue", "À l’entrée du village, le peintre s’agenouille et prend la patte du chien."],
+    ["Scriptorium aux chandelles", "À la lueur vacillante des bougies, les moines écrivent sur leurs pupitres."],
+    ["Atelier de filage", "Suivez le fil des doigts de chaque fileuse jusqu’au fuseau suspendu devant ses genoux."],
+    ["Glossaire enluminé", "Dans la marge, cherchez le chat gris, l’oiseau haut sur pattes et le crapaud tacheté."]
+  ],
+  "de": [
+    ["Narrenschiff", "Folge den goldenen Windstößen, die das rote Segel blähen."],
+    ["Blau-goldene Handschrift", "Suche zwischen den Leitern die Nonne und den Gelehrten mit dem Buch."],
+    ["Pfötchen am Dorfrand", "Der Maler kniet nieder und nimmt die Pfote des Jagdhunds in die Hand."],
+    ["Skriptorium bei Kerzenlicht", "Im flackernden Kerzenlicht schreiben die Mönche an ihren schrägen Pulten."],
+    ["Spinnstube", "Folge dem Faden von den Fingern der Spinnerinnen hinunter zu den Spindeln."],
+    ["Illustriertes Glossar", "Entdecke am Seitenrand die graue Katze, den langbeinigen Vogel und die gefleckte Kröte."]
+  ],
+  "es": [
+    ["La nave de los locos", "Sigue las ráfagas doradas que hinchan la vela roja."],
+    ["Manuscrito azul y oro", "Busca entre las escaleras a la monja y al erudito que sostiene un libro."],
+    ["Una pata tendida", "A la entrada del pueblo, el pintor se arrodilla y toma la pata del perro."],
+    ["Scriptorium a la luz de las velas", "A la luz temblorosa de las velas, los monjes escriben en sus pupitres inclinados."],
+    ["Taller de hilado", "Sigue el hilo desde los dedos de cada hilandera hasta el huso que cuelga ante sus rodillas."],
+    ["Glosario iluminado", "Busca en el margen al gato gris, al ave zancuda y al sapo moteado."]
+  ],
+  "pt": [
+    ["A nau dos loucos", "Siga as rajadas douradas que enchem a vela vermelha."],
+    ["Manuscrito azul e dourado", "Procure entre as escadas a freira e o estudioso que segura um livro."],
+    ["Uma pata estendida", "Na entrada da vila, o pintor se ajoelha e segura a pata do cão."],
+    ["Scriptorium à luz de velas", "À luz trêmula das velas, os monges escrevem em suas mesas inclinadas."],
+    ["Oficina de fiação", "Siga o fio dos dedos de cada fiandeira até o fuso que pende diante dos joelhos."],
+    ["Glossário iluminado", "Procure na margem o gato cinza, a ave de pernas longas e o sapo pintado."]
+  ]
+}

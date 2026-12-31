@@ -1,0 +1,44 @@
+三角海草|Triangular kelp|三角の海藻|삼각 해초|Algue triangulaire|Dreiecks-Alge|Alga triangular|Alga triangular
+上下浮游|Bob up and down|上下に漂う|위아래로 떠다니기|Flotter de haut en bas|Auf und ab treiben|Flotar en vertical|Flutuar na vertical
+下潜|Dive down|潜る|잠수|Plonger|Abtauchen|Sumergirse|Mergulhar
+光树树干|Luminous trunk|光の木の幹|빛나무 줄기|Tronc lumineux|Leuchtender Stamm|Tronco luminoso|Tronco luminoso
+光芽|Glowing bud|光の芽|빛나는 새싹|Bourgeon lumineux|Leuchtende Knospe|Brote luminoso|Broto luminoso
+台座|Pedestal|台座|받침대|Piédestal|Sockel|Pedestal|Pedestal
+叶柄|Leaf stalks|葉柄|잎자루|Pétioles|Blattstiele|Pecíolos|Pecíolos
+叶片|Leaf|葉|잎|Feuille|Blatt|Hoja|Folha
+垂藤|Hanging vine|垂れた蔓|늘어진 덩굴|Liane suspendue|Hängende Ranke|Enredadera colgante|Cipó suspenso
+垂藤轻摆|Vine sway|蔓の揺れ|덩굴 흔들림|Balancement de la liane|Rankenwiegen|Balanceo de enredadera|Balanço do cipó
+层岩|Rock shelf|岩棚|층바위|Corniche rocheuse|Felsbank|Cornisa de roca|Patamar de rocha
+弧形枝|Arched stem|弓なりの枝|아치형 가지|Tige courbée|Gebogener Zweig|Tallo curvo|Caule curvo
+悬岩|Overhang|張り出す岩|돌출 바위|Surplomb|Felsüberhang|Saliente|Rocha saliente
+扇鳍鱼|Fanfin|扇ひれの魚|부채지느러미 물고기|Poisson éventail|Fächerfisch|Pez abanico|Peixe-leque
+摆尾游动|Tail strokes|尾びれで泳ぐ|꼬리로 헤엄치기|Battements de queue|Flossenschlag|Coletazos|Batidas de cauda
+斜射光束|Slanting rays|斜光|비스듬한 빛줄기|Rayons obliques|Schräge Lichtstrahlen|Rayos oblicuos|Raios oblíquos
+方形树冠|Square canopy|四角い樹冠|사각 수관|Cime carrée|Eckige Baumkrone|Copa cuadrada|Copa quadrada
+方灯|Square lantern|四角い灯り|사각 등불|Lanterne carrée|Eckige Laterne|Farol cuadrado|Lanterna quadrada
+枝条摇动|Swaying stems|枝の揺れ|가지 흔들림|Tiges ondulantes|Zweigwiegen|Balanceo de tallos|Balanço dos caules
+树冠闪光|Canopy glimmer|樹冠のきらめき|수관의 반짝임|Scintillement de la cime|Kronenschimmer|Brillo de la copa|Brilho da copa
+水下天光|Underwater light|水中の光|물속 햇빛|Lumière sous-marine|Unterwasserlicht|Luz submarina|Luz subaquática
+水波起伏|Undulate|波打つ|출렁이기|Onduler|Wellenbewegung|Ondular|Ondular
+水草摆动|Kelp sway|水草の揺れ|수초 흔들림|Oscillation des algues|Algenschwanken|Vaivén de algas|Balanço das algas
+水面波纹|Surface ripples|水面の波紋|수면 잔물결|Rides à la surface|Wasserkräuselung|Ondas de superficie|Ondas na superfície
+洞内雾气|Cave mist|洞窟の霧|동굴 안개|Brume de la grotte|Höhlennebel|Niebla de la cueva|Névoa da caverna
+洞壁剪影|Cave wall silhouette|洞壁の影|동굴 벽 실루엣|Silhouette de paroi|Höhlenwand im Schatten|Silueta de la pared|Silhueta da parede
+洞底山脊|Cave floor ridge|洞窟の尾根|동굴 능선|Crête de la grotte|Höhlengrat|Cresta de la cueva|Crista da caverna
+洞顶|Cave ceiling|洞窟の天井|동굴 천장|Voûte|Höhlendecke|Techo de la cueva|Teto da caverna
+流光|Drifting lights|漂う光|흐르는 빛|Lueurs flottantes|Treibende Lichter|Luces flotantes|Luzes flutuantes
+浮光闪烁|Twinkle|またたき|반짝임|Scintiller|Funkeln|Centellear|Cintilar
+深蓝水层|Blue depths|蒼い深み|짙푸른 수심|Profondeurs bleues|Blaue Tiefe|Fondo azul|Profundezas azuis
+游鱼|Fish|泳ぐ魚|헤엄치는 물고기|Poisson|Fisch|Pez|Peixe
+滑翔|Glide|滑空|활공|Planer|Gleiten|Planear|Planar
+潜水身影|Diving figure|潜る影|잠수하는 형상|Silhouette en plongée|Tauchende Gestalt|Silueta sumergida|Silhueta em mergulho
+灯光明灭|Lantern pulse|灯りの明滅|등불 깜박임|Pulsation lumineuse|Laternenpuls|Destello de farol|Pulsar da lanterna
+灯柱|Lamp post|街灯の柱|등불 기둥|Réverbère|Laternenmast|Poste del farol|Poste da lanterna
+石瓮|Stone urn|石の壺|돌항아리|Urne en pierre|Steinurne|Urna de piedra|Urna de pedra
+细枝|Sprig|小枝|잔가지|Brindille|Zweig|Ramita|Raminho
+荧光孢子|Glowing spores|光る胞子|빛나는 포자|Spores lumineuses|Leuchtsporen|Esporas luminosas|Esporos luminosos
+轻摇|Gentle sway|そよぎ|살랑이기|Balancement léger|Sanftes Wiegen|Balanceo suave|Balanço suave
+翻转潜游|Roll and dive|回転潜水|회전 잠수|Plongée en vrille|Tauchrolle|Giro y descenso|Giro e mergulho
+迎流舒展|Unfurl in the current|流れに広がる|물결에 펼치기|Se déployer dans le courant|In der Strömung entfalten|Abrirse en la corriente|Abrir na corrente
+升起发光|Rise and shine|浮上して輝く|떠오르며 빛나기|S'élever et briller|Aufsteigen und leuchten|Ascender y brillar|Subir e brilhar
+侧身转向|Bank and turn|旋回|방향 틀기|Virage incliné|Kurve schwimmen|Virar|Virar

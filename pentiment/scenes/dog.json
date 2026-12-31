@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "猎犬",
+  "size": [480, 320],
+  "objects": [
+    {"id":"dog","type":"hound","x":206,"y":278,"action":"sit","shadow":true}
+  ]
+}

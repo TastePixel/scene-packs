@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "name": "村口握爪",
+  "size": [1920, 1080],
+  "style": {
+    "paper": 0.59,
+    "colors": {
+      "painter": {"cap":"#b75c45","tunic":"#b25b46"},
+      "hound": {"fur":"#5d493f"},
+      "house": {"plaster":"#baac94"},
+      "meadow": {"grass":"#817f42"}
+    }
+  },
+  "objects": [
+    {"id":"land","type":"meadow","x":0,"y":0,"seed":960},
+    {"id":"house","type":"house","x":0,"y":0,"seed":14751},
+    {"id":"tower","type":"tower","x":1700,"y":0},
+    {"id":"shrubs","type":"bushes","x":1258,"y":804},
+    {"id":"tuft1","type":"grass","x":1189,"y":804},
+    {"id":"tuft2","type":"grass","x":1437,"y":820,"seed":19},
+    {"id":"tuft3","type":"grass","x":632,"y":804,"colors":{"blade":"#a29e4b94"}},
+    {"id":"tuft4","type":"grass","x":1060,"y":809,"seed":38,"colors":{"blade":"#a29e4b94"}},
+    {"id":"lamb","type":"sheep","x":1365,"y":451},
+    {"id":"seamstress","type":"woman","x":64,"y":873,"shadow":true},
+    {"id":"child","type":"boy","x":1377,"y":964,"shadow":true},
+    {"id":"artist","type":"painter","x":1014,"y":962,"action":"shake","shadow":true},
+    {"id":"dog","type":"hound","x":754,"y":960,"action":"shake","shadow":true}
+  ]
+}

@@ -1,0 +1,70 @@
+入水气泡|Plunging bubbles|水に潜る泡|물속 기포|Bulles immergées|Tauchblasen|Burbujas sumergidas|Bolhas submersas
+前景枯枝|Dry branches in front|手前の枯れ枝|앞쪽 마른 가지|Branches sèches au premier plan|Dürre Zweige im Vordergrund|Ramas secas en primer plano|Galhos secos em primeiro plano
+卷入深水|Swirl into the deep|深みに巻き込む|깊이 휘말리기|Tourbillon vers le fond|In die Tiefe wirbeln|Remolino hacia el fondo|Redemoinho para o fundo
+古树盘根|Ancient tree roots|古木の根|고목 뿌리|Racines du vieil arbre|Alte Baumwurzeln|Raíces del árbol antiguo|Raízes da árvore antiga
+右侧树洞|Tree hollow on the right|右の木のうろ|오른쪽 나무 구멍|Creux à droite|Rechte Baumhöhle|Hueco del árbol a la derecha|Oco da árvore à direita
+垂落岩穹|Overhanging vault|張り出した岩天井|돌출된 바위 천장|Voûte en surplomb|Überhängendes Gewölbe|Bóveda saliente|Abóbada saliente
+嫩枝摆动|Twig sway|小枝の揺れ|잔가지 흔들림|Balancement du rameau|Zweig wiegen|Balanceo de ramita|Balanço do ramo
+对岸林影|Trees across the pool|対岸の森影|건너편 숲 그림자|Bois de la rive opposée|Wald am Gegenufer|Bosque de la otra orilla|Bosque da outra margem
+岩缝悬根|Root in a fissure|岩間の垂れ根|틈새의 뿌리|Racine dans la faille|Wurzel in der Felsritze|Raíz en la grieta|Raiz na fenda
+悬根轻荡|Hanging root sway|垂れ根の揺れ|늘어진 뿌리 흔들림|Oscillation de la racine|Hängewurzel wiegen|Vaivén de la raíz|Balanço da raiz
+悬苔横枝|Mossy bough|苔の垂れる枝|이끼 낀 가지|Branche moussue|Moosiger Ast|Rama con musgo|Galho com musgo
+斜卧树干|Sloping log|傾いた倒木|기울어진 나무|Tronc incliné|Schräger Stamm|Tronco inclinado|Tronco inclinado
+斜岩平台|Sloping rock shelf|傾いた岩棚|기울어진 바위 선반|Corniche inclinée|Schräger Felsvorsprung|Cornisa inclinada|Saliência inclinada
+林边符文石门|Runic stone door|森のルーン石扉|룬 석문|Porte de pierre runique|Runentor|Puerta de piedra rúnica|Porta de pedra rúnica
+林隙光束|Forest sunbeams|木漏れ日|숲속 햇살|Rayons de la forêt|Waldlichtstrahlen|Rayos del bosque|Raios na floresta
+水下左崖|Left submerged cliff|水中の左崖|왼쪽 수중 절벽|Falaise immergée à gauche|Linke Unterwasserklippe|Acantilado sumergido izquierdo|Penhasco submerso à esquerda
+水下明灭|Underwater glimmer|水中の明滅|물속 깜박임|Lueur sous-marine|Unterwasserflimmern|Destello bajo el agua|Brilho subaquático
+水底石拱|Submerged arch|水底の石橋|수중 돌 아치|Arche immergée|Unterwasserbogen|Arco sumergido|Arco submerso
+水草中的星光|Spark in water weeds|水草の中の星明かり|수초 속 별빛|Éclat dans les algues|Funke im Seegras|Chispa entre algas|Faísca nas algas
+泛起波光|Rippling light|水面のきらめき|물결의 반짝임|Reflets ondulants|Wellenfunkeln|Reflejos ondulantes|Reflexos ondulantes
+洞口曲枝|Curved branch at the entrance|洞口の曲がり枝|입구의 굽은 가지|Branche courbe à l’entrée|Gebogener Ast am Eingang|Rama curva en la entrada|Galho curvo na entrada
+洞壁粗根|Thick cave root|洞壁の太い根|동굴 벽의 굵은 뿌리|Grosse racine de la grotte|Dicke Höhlenwurzel|Raíz gruesa de la cueva|Raiz grossa da caverna
+洞外树影|Tree shadows outside|洞外の樹影|동굴 밖 나무 그림자|Ombre des arbres dehors|Baumschatten draußen|Sombras de árboles fuera|Sombras externas das árvores
+洞底细枝|Cave twig|洞底の小枝|동굴 바닥 잔가지|Brindille de la grotte|Höhlenzweig|Ramita de la cueva|Raminho da caverna
+洞顶左脊|Left vault ridge|洞天井の左稜|천장 왼쪽 능선|Crête gauche de la voûte|Linker Höhlengrat|Cresta izquierda de la bóveda|Crista esquerda da abóbada
+浮石沉浮|Stone bobbing|浮石の上下|돌의 오르내림|Flottement de la pierre|Stein auf und ab|Vaivén de la piedra|Oscilação da pedra
+浮石涟漪|Ripples around the stone|浮石の波紋|떠 있는 돌의 파문|Rides autour de la pierre|Steinwellen|Ondas junto a la piedra|Ondas junto à pedra
+漂浮煤尘|Soot motes|漂う煤|떠도는 그을음|Suie en suspension|Rußpartikel|Motas de hollín|Partículas de fuligem
+潭面倒影|Pool reflections|淵の映り込み|연못의 반사|Reflets du bassin|Teichspiegelung|Reflejos del estanque|Reflexos da lagoa
+潭面光纹|Glints on the pool|淵の光紋|수면의 빛무늬|Lueurs sur le bassin|Licht auf dem Teich|Brillos del estanque|Brilhos da lagoa
+激起白雾|Spray rising|しぶきが舞う|물안개 피어오름|Brume ascendante|Gischt aufwirbeln|Rocío ascendente|Névoa ascendente
+瀑前芦苇|Reeds by the falls|滝の前の葦|폭포 앞 갈대|Roseaux de la cascade|Schilf am Wasserfall|Juncos de la cascada|Juncos da cascata
+瀑后岩台|Shelf behind the falls|滝裏の岩棚|폭포 뒤 바위|Corniche derrière la cascade|Fels hinter dem Fall|Roca tras la cascada|Rocha atrás da cascata
+瀑布水帘|Water curtain|滝の水幕|폭포 물막|Rideau d’eau|Wasservorhang|Cortina de agua|Cortina de água
+瀑布流线|Waterfall streaks|滝の流線|폭포 물줄기|Filets de la cascade|Wasserfallsträhnen|Hilos de cascada|Fios da cascata
+煤尘上升|Soot rising|煤が立ち上る|그을음 상승|Montée de la suie|Ruß aufsteigen lassen|Hollín ascendente|Fuligem ascendente
+环流扩散|Expanding rings|広がる波紋|퍼지는 파문|Anneaux en expansion|Kreiswellen ausbreiten|Anillos expansivos|Anéis em expansão
+琥珀色峭壁|Amber cliff|琥珀色の崖|호박빛 절벽|Falaise ambrée|Bernsteinklippe|Acantilado ámbar|Penhasco âmbar
+白色浮石|White floating stone|白い浮石|하얀 부유석|Pierre blanche flottante|Weißer Schwimmstein|Piedra flotante blanca|Pedra flutuante branca
+白花丛|White blossoms|白花の茂み|흰 꽃송이|Fleurs blanches|Weiße Blüten|Flores blancas|Flores brancas
+石门上岩窟|Grotto above the gate|石扉の上の岩窟|석문 위 동굴|Grotte au-dessus de la porte|Grotte über dem Tor|Gruta sobre la puerta|Gruta sobre o portão
+石门前草坡|Grassy bank at the gate|石扉前の草地|석문 앞 풀밭|Talus herbeux à la porte|Grashang am Tor|Ladera junto a la puerta|Encosta junto ao portão
+硫黄池波纹|Sulphur ripples|硫黄池のさざ波|유황 연못 물결|Ondes soufrées|Schwefelwellen|Ondas de azufre|Ondas de enxofre
+碎石坡|Scree slope|礫の斜面|자갈 비탈|Éboulis|Geröllhang|Talud de piedras|Encosta de cascalho
+碧潭深水|Turquoise depths|碧い淵の深み|푸른 연못 깊은 곳|Profondeurs turquoise|Türkise Tiefe|Fondo turquesa|Fundo turquesa
+花岛苔床|Moss on the flower isle|花島の苔床|꽃섬 이끼|Mousse de l’île fleurie|Moos der Blumeninsel|Musgo de la isla florida|Musgo da ilha florida
+花粉飘散|Drifting pollen|花粉の飛散|꽃가루 날림|Dispersion du pollen|Pollenflug|Polen al viento|Pólen ao vento
+花芯发光|Glowing center|花芯の輝き|빛나는 꽃술|Cœur lumineux|Leuchtende Blütenmitte|Centro luminoso|Centro luminoso
+苔岸断木|Broken log on mossy bank|苔岸の折れ木|이끼 둑의 부러진 나무|Tronc de la rive moussue|Stamm am Moosufer|Tronco en la orilla musgosa|Tronco na margem musgosa
+荒谷石影|Valley rock shadows|谷の岩影|계곡 바위 그림자|Ombres rocheuses du val|Felsschatten im Tal|Sombras del valle|Sombras do vale
+萤光花粉|Glowing pollen|光る花粉|빛나는 꽃가루|Pollen lumineux|Leuchtender Pollen|Polen brillante|Pólen brilhante
+萤绿花苞|Luminous green bud|若緑の光るつぼみ|빛나는 녹색 봉오리|Bouton vert lumineux|Leuchtend grüne Knospe|Capullo verde luminoso|Botão verde luminoso
+落水飞沫|Waterfall spray|滝しぶき|폭포 물보라|Écume de la cascade|Wasserfallgischt|Rocío de la cascada|Espuma da cascata
+迎风摇花|Flowers in the breeze|風に揺れる花|바람에 흔들리는 꽃|Fleurs dans la brise|Blüten im Wind|Flores al viento|Flores ao vento
+近处黑岩|Dark rock in front|手前の黒岩|앞쪽 검은 바위|Roche sombre au premier plan|Dunkler Vordergrundfels|Roca negra en primer plano|Rocha escura em primeiro plano
+金池倒影|Golden reflections|金色の映り込み|황금빛 반사|Reflets dorés|Goldene Spiegelung|Reflejos dorados|Reflexos dourados
+金池水线|Golden waterline|金色の水際|황금빛 수면선|Ligne d’eau dorée|Goldene Wasserlinie|Línea de agua dorada|Linha de água dourada
+金色洞口|Golden cave entrance|金色の洞口|황금빛 동굴 입구|Entrée dorée|Goldener Höhleneingang|Entrada dorada|Entrada dourada
+金雾光晕|Golden mist halo|金霧の光輪|금빛 안개 후광|Halo de brume dorée|Goldener Nebelschein|Halo de niebla dorada|Halo de névoa dourada
+阳光微尘|Sunlit motes|陽光の塵|햇살 속 먼지|Poussière au soleil|Sonnenstaub|Motas al sol|Poeira ao sol
+随光浮升|Drift in sunlight|光に舞い上がる|햇살 속 떠오름|Envol dans la lumière|Im Licht schweben|Flotar en la luz|Flutuar na luz
+雾中树干|Trunk in the mist|霧の中の幹|안갯속 나무|Tronc dans la brume|Baumstamm im Nebel|Tronco entre niebla|Tronco na névoa
+霭中天光|Misty skylight|霞む空の光|안갯속 하늘빛|Lumière brumeuse|Dunstiges Himmelslicht|Luz entre bruma|Luz na bruma
+青苔石窝|Mossy hollow|苔むしたくぼみ|이끼 낀 움푹한 곳|Creux moussu|Moosmulde|Hueco musgoso|Cavidade musgosa
+飞流直下|Plummeting water|急落する水流|쏟아지는 물줄기|Chute rapide|Herabstürzen|Caída de agua|Queda de água
+黄石裂壁|Cracked yellow rock|割れた黄岩|갈라진 황색 바위|Roche jaune fendue|Rissiger gelber Fels|Roca amarilla agrietada|Rocha amarela rachada
+远处盘根|Distant tangled roots|遠くの絡み根|멀리 얽힌 뿌리|Racines lointaines|Ferne Wurzeln|Raíces lejanas|Raízes distantes
+池岸巨岩|Boulder on the bank|池辺の巨岩|물가의 큰 바위|Rocher de la rive|Fels am Ufer|Peñasco de la orilla|Rochedo da margem
+薄雾石岸|Misty stone bank|霞む岩岸|안개 낀 바위 둑|Rive rocheuse brumeuse|Nebliges Felsufer|Orilla rocosa brumosa|Margem rochosa enevoada
+赭石前坡|Ochre foreground slope|手前の黄土色の斜面|앞쪽 황토 비탈|Pente ocre au premier plan|Ockerhang im Vordergrund|Pendiente ocre en primer plano|Encosta ocre em primeiro plano

@@ -1,0 +1,38 @@
+格里斯|Gris|グリス|그리스|Gris|Gris|Gris|Gris
+远景|Background|遠景|배경|Arrière-plan|Hintergrund|Fondo|Fundo
+地形|Terrain|地形|지형|Relief|Gelände|Terreno|Terreno
+建筑|Architecture|建物|건축물|Architecture|Bauwerke|Arquitectura|Arquitetura
+角色|Character|人物|인물|Personnage|Figur|Personaje|Personagem
+碎片|Fragments|破片|파편|Fragments|Fragmente|Fragmentos|Fragmentos
+生灵|Creatures|生き物|생물|Créatures|Wesen|Criaturas|Criaturas
+植被|Plants|植物|식물|Plantes|Pflanzen|Plantas|Plantas
+光影|Lighting|光と影|빛과 그림자|Éclairage|Licht und Schatten|Iluminación|Iluminação
+水彩纸纹|Watercolor paper|水彩紙の質感|수채화 종이 질감|Papier aquarelle|Aquarellpapier|Papel de acuarela|Papel de aquarela
+迈步|Stride|大股で歩く|내딛기|Avancer|Schreiten|Dar un paso|Dar um passo
+跃起|Leap|跳躍|뛰어오르기|Bondir|Springen|Saltar|Saltar
+俯冲|Swoop|急降下|급강하|Piquer|Sturzflug|Caer en picado|Mergulhar
+悬停|Hover|浮遊|떠 있기|Flotter|Schweben|Flotar|Flutuar
+游动|Swim|泳ぐ|헤엄치기|Nager|Schwimmen|Nadar|Nadar
+迎风站立|Stand in the wind|風を受けて立つ|바람을 맞으며 서기|Face au vent|Im Wind stehen|De pie al viento|De pé ao vento
+东侧红岩|Eastern rock|東の赤い岩|동쪽 붉은 바위|Rocher de l’est|Östlicher Fels|Roca oriental|Rocha a leste
+前景沙丘|Near dune|手前の砂丘|앞쪽 모래 언덕|Dune au premier plan|Vordere Düne|Duna cercana|Duna próxima
+塔窗星点|Tower glint|塔の光点|탑의 별빛|Lueur de la tour|Turmfunkeln|Destello de la torre|Brilho da torre
+孤树主干|Lone tree trunk|一本木の幹|홀로 선 나무 줄기|Tronc solitaire|Baumstamm|Tronco del árbol|Tronco da árvore
+山间薄雾|Mountain mist|山の霧|산안개|Brume des montagnes|Bergnebel|Niebla de montaña|Névoa das montanhas
+左侧断崖|Left cliff|左の崖|왼쪽 절벽|Falaise à gauche|Linke Klippe|Acantilado izquierdo|Penhasco esquerdo
+悬转|Drift and spin|漂って回る|맴돌기|Virevolter|Schwebend drehen|Girar en el aire|Girar no ar
+朱红山坡|Vermilion slope|朱色の坂|주홍빛 비탈|Pente vermillon|Zinnoberroter Hang|Ladera bermellón|Encosta vermelha
+树梢|Treetop|梢|나뭇가지 끝|Cime|Baumspitze|Copa|Copa
+沙脊|Sand ridge|砂の尾根|모래 능선|Crête de sable|Sandkamm|Cresta de arena|Crista de areia
+破碎斜塔|Broken leaning tower|崩れた斜塔|무너진 사탑|Tour penchée en ruine|Schiefe Turmruine|Torre inclinada en ruinas|Torre inclinada em ruínas
+粉色山峰|Rose peak|桃色の山頂|분홍 봉우리|Sommet rose|Rosa Gipfel|Cumbre rosa|Pico rosa
+细杆|Thin stem|細い茎|가느다란 줄기|Tige fine|Dünner Stiel|Tallo fino|Haste fina
+绯色天空|Blush sky|薄紅の空|연분홍 하늘|Ciel rosé|Rosaroter Himmel|Cielo rosado|Céu rosado
+落日|Setting sun|夕日|지는 해|Soleil couchant|Abendsonne|Sol poniente|Sol poente
+赤云|Crimson clouds|赤い雲|붉은 구름|Nuages rouges|Rote Wolken|Nubes rojas|Nuvens vermelhas
+赤岩碎块|Red rock shard|赤岩の破片|붉은 바위 조각|Éclat de roche rouge|Roter Felssplitter|Fragmento de roca roja|Fragmento de rocha vermelha
+迎风弯曲|Bend in the wind|風にしなる|바람에 휘어지기|Plier au vent|Im Wind biegen|Curvarse al viento|Curvar ao vento
+近处山脊|Near ridge|手前の尾根|가까운 능선|Crête proche|Naher Grat|Cresta cercana|Cume próximo
+随风飘散|Blow away|風に舞う|바람에 흩날리기|Se disperser|Verwehen|Dispersarse|Dispersar
+风向标|Weather vane|風見|풍향계|Girouette|Windfahne|Veleta|Cata-vento
+风尘|Dust|砂ぼこり|먼지|Poussière|Staub|Polvo|Poeira
